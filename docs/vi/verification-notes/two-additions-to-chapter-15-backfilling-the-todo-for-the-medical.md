@@ -1,0 +1,32 @@
+# Hồ sơ xác minh: Bổ sung 2 mục ở Mục 15 + điền lại TODO cho mục hồ sơ bệnh án ở Mục 24
+
+Ngày xác minh: 2026-09-07. Tổng số mục trong sách: 344 → 346; Mục 24, mục 6 được nâng từ cấp C (nguồn còn TODO) lên cấp A.
+
+**Đợt này cũng đính chính một kết luận sai trong hai hồ sơ xác minh trước.** Trước đó trong đợt này, việc tìm kiếm 《商品房屋租赁管理办法》《房地产经纪管理办法》《医疗纠纷预防和处理条例》《医疗机构病历管理规定》 trong Cơ sở dữ liệu Văn bản Chính sách Quốc vụ viện không trả về kết quả. Dựa trên đó, hai hồ sơ
+[追加-慢病长护险与个人信息权利.md](additions-to-sections-14-16-and-17.md) và [24-25-看病与身后事.md](adding-sections-24-and-25.md)
+đã ghi rằng các văn bản này “không có trong Cơ sở dữ liệu Văn bản Chính sách Quốc vụ viện”. Kết luận đó sai vì tham số tìm kiếm là `searchfield=title|default`: thêm `default` khiến các văn bản quy hoạch khớp với nội dung bị đưa vào kết quả và đẩy các kết quả khớp chính xác với tiêu đề ra ngoài. Sau khi đổi thành `searchfield=title`, cả bốn văn bản đều xuất hiện trong một lần tìm kiếm. Các kết luận liên quan trong hai hồ sơ đó không còn giá trị; lấy tài liệu này làm căn cứ.
+
+---
+
+## I. Nội dung gốc đã đối chiếu từng mục
+
+| Nguồn | Nội dung đã đối chiếu | Dùng cho |
+| --- | --- | --- |
+| 《医疗纠纷预防和处理条例》（国务院令第 701 号）<https://www.gov.cn/zhengce/zhengceku/2018-08/31/content_5318057.htm> | Điều 15: “Cơ sở y tế và nhân viên y tế phải lập và lưu giữ hồ sơ bệnh án đầy đủ theo quy định của cơ quan y tế thuộc Quốc vụ viện.” “Không tổ chức, cá nhân nào được sửa đổi, làm giả, che giấu, hủy hoại hoặc chiếm đoạt hồ sơ bệnh án.” Điều 16: “Người bệnh có quyền xem và sao chép toàn bộ hồ sơ bệnh án, bao gồm hồ sơ khám ngoại trú, bệnh án nội trú, bảng nhiệt độ, phiếu y lệnh, phiếu xét nghiệm (báo cáo xét nghiệm), tài liệu chẩn đoán hình ảnh, giấy đồng ý khám đặc biệt, giấy đồng ý phẫu thuật, hồ sơ phẫu thuật và gây mê, tài liệu giải phẫu bệnh, hồ sơ chăm sóc, chi phí y tế và các tài liệu khác thuộc hồ sơ bệnh án theo quy định của cơ quan y tế thuộc Quốc vụ viện.” “Khi người bệnh yêu cầu sao chép hồ sơ bệnh án, cơ sở y tế phải cung cấp dịch vụ sao chép và đóng dấu xác nhận lên bản sao. Người bệnh hoặc thân nhân gần gũi của họ phải có mặt khi sao chép hồ sơ. Theo yêu cầu của người bệnh, cơ sở y tế có thể thu phí sao chép; mức phí phải được công khai.” “Nếu người bệnh qua đời, thân nhân gần gũi của họ có thể xem và sao chép hồ sơ bệnh án theo quy định của Quy định này.” | Mục 24, mục 6 (điền lại) |
+| 《医疗机构病历管理规定（2013 年版）》<http://www.gov.cn/gongbao/content/2014/content_2600084.htm> | “Cơ sở y tế phải chỉ định bộ phận hoặc nhân viên chuyên trách hay kiêm nhiệm tiếp nhận yêu cầu sao chép hồ sơ bệnh án.” “Việc sao chép phải được thực hiện khi người nộp đơn có mặt; sau khi người nộp đơn và cơ sở y tế cùng xác nhận bản sao chính xác, cơ sở y tế đóng dấu xác nhận.” “Cơ sở y tế có thể thu phí sao chép hồ sơ bệnh án theo quy định.” Văn bản cũng liệt kê các loại hồ sơ bệnh án có thể sao chép, gồm tài liệu chẩn đoán hình ảnh, báo cáo giải phẫu bệnh và báo cáo xét nghiệm. | Như trên |
+| 《房地产经纪管理办法》（住建部、发展改革委、人社部令第 8 号，2016 年第 29 号令修改）<http://www.gov.cn/gongbao/content/2011/content_1918920.htm> | Điều 24: “Nếu các bên giao dịch bất động sản thỏa thuận để tổ chức môi giới bất động sản thu và chi hộ tiền giao dịch, tiền phải được chuyển qua tài khoản tiền gửi chuyên dụng để quyết toán giao dịch của khách hàng do tổ chức môi giới mở tại ngân hàng.” Điều 18: “Dịch vụ môi giới bất động sản áp dụng chế độ niêm yết giá rõ ràng… Các hạng mục dịch vụ môi giới, nội dung dịch vụ, mức phí và giá cả, thông tin bất động sản liên quan phải được niêm yết ở vị trí dễ thấy tại nơi kinh doanh.” Điều 19: “Nếu từ hai tổ chức môi giới bất động sản trở lên cùng thực hiện một giao dịch môi giới bất động sản, họ chỉ được thu hoa hồng cho một giao dịch và không được thu thêm phí của bên ủy thác.” Điều 17: “Nếu tổ chức môi giới bất động sản cung cấp các dịch vụ khác như làm thủ tục vay vốn hoặc đăng ký bất động sản thay mặt khách hàng, tổ chức đó phải giải thích nội dung dịch vụ, mức phí và các thông tin liên quan cho khách hàng. Sau khi khách hàng đồng ý, hai bên phải ký hợp đồng riêng.” | Mục 15, “Đừng để môi giới thu hộ tiền bán nhà đã qua sử dụng” |
+| 《商品房屋租赁管理办法》（住建部令第 6 号）<http://www.gov.cn/gongbao/content/2011/content_1845070.htm> | Điều 8: “Khi cho thuê nhà ở, phòng theo thiết kế ban đầu là đơn vị cho thuê nhỏ nhất; diện tích sàn bình quân đầu người không được thấp hơn mức tối thiểu do chính quyền nhân dân địa phương quy định. Không được cho thuê bếp, nhà vệ sinh, ban công và kho dưới tầng hầm để người ở.” Điều 9: “Bên cho thuê phải thực hiện nghĩa vụ sửa chữa nhà theo hợp đồng và bảo đảm nhà cùng các thiết bị bên trong an toàn… Trong thời hạn hợp đồng thuê nhà, bên cho thuê không được đơn phương tùy tiện tăng tiền thuê.” | Mục 15, “Đừng thuê phòng bị ngăn chia” |
+
+## II. Những nội dung vẫn chưa tìm được
+
+| Nội dung cần tìm | Kết quả |
+| --- | --- |
+| Toàn văn 《社会保险法》 (căn cứ pháp lý về thừa kế tiền trong tài khoản hưu trí cá nhân và trợ cấp tuất) | Cơ sở dữ liệu này chỉ lưu văn bản của hệ thống Quốc vụ viện; không có luật do Đại hội Đại biểu Nhân dân Toàn quốc ban hành. Chuyên mục pháp luật của Viện Kiểm sát Nhân dân Tối cao cũng không có. Liên kết dự đoán trên npc.gov.cn dẫn đến trang điều hướng. TODO liên quan ở Mục 25 vẫn giữ nguyên. |
+| Mức cụ thể của trợ cấp mai táng và trợ cấp tuất | Văn bản của Bộ Nhân lực và An sinh Xã hội không có trong cơ sở dữ liệu; máy này không truy cập được mohrss.gov.cn. TODO liên quan ở Mục 25 vẫn giữ nguyên. |
+| Mức trách nhiệm bảo hiểm bắt buộc trách nhiệm dân sự xe cơ giới, thông báo về xét nghiệm vi chất ở trẻ em, và thủ tục rút gọn tiền gửi nhỏ của người gửi tiền đã qua đời | Tìm lại bằng `searchfield=title` vẫn không có kết quả. |
+
+## III. Cách phân loại và mức lợi ích
+
+- Tài khoản chuyên dụng cho tiền giao dịch mua bán nhà đã qua sử dụng được xếp loại “tiền, lớn”: một giao dịch có thể lên đến hàng trăm nghìn hoặc vài triệu nhân dân tệ, là khoản giao dịch đơn lẻ lớn nhất trong sách.
+- Phòng bị ngăn chia được xếp loại “tiền, trung bình”: hậu quả trực tiếp là phải chuyển nhà nếu bị xử lý, mất tiền đặt cọc và tiền thuê đã trả; khoản tổn thất ở mức vài trăm đến vài nghìn nhân dân tệ. Rủi ro hỏa hoạn được nêu trong phần ghi chú, không quy đổi thành mức lợi ích (cuốn sách này không quy đổi giữa các nhóm chỉ số).
+- Nhóm lợi ích và mức lợi ích của mục hồ sơ bệnh án ở Mục 24 không đổi (“tiền, trung bình”); chỉ cấp độ bằng chứng được nâng từ C lên A.

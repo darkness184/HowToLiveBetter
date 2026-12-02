@@ -9,11 +9,8 @@
 //
 // DOI 不去打开出版商页面：Wiley、SAGE 这些站对机器请求一律 403，查了也白查。
 // 改问 doi.org 的登记处接口，它只回答「这个 DOI 存不存在」，正好是这里要的。
-import { readFileSync, readdirSync, appendFileSync } from 'node:fs';
-import { resolve, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+import { appendFileSync } from 'node:fs';
+import { BOOK_README, chapterFiles, guideFiles, read } from './lib/book.mjs';
 const limitArg = process.argv.indexOf('--limit');
 const LIMIT = limitArg > 0 ? Number(process.argv[limitArg + 1]) : Infinity;
 const CONCURRENCY = 8;
@@ -22,15 +19,15 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 
 // 链接从哪来：book/ 每节、docs/ 根下的长文（核实记录是历史状态，不查）、README。
 const files = [
-  ...readdirSync(resolve(ROOT, 'book')).filter(f => /^\d\d-.*\.md$/.test(f)).map(f => `book/${f}`),
-  ...readdirSync(resolve(ROOT, 'docs')).filter(f => f.endsWith('.md') && f !== '引用对照.md').map(f => `docs/${f}`),
-  'README.md',
+  ...chapterFiles(),
+  ...guideFiles(),
+  BOOK_README,
 ];
 
 // url -> 第一次出现的位置
 const where = new Map();
 for (const f of files) {
-  readFileSync(resolve(ROOT, f), 'utf8').split(/\r?\n/).forEach((line, i) => {
+  read(f).split('\n').forEach((line, i) => {
     // 来源栏的链接写成 <url>，尖括号里的整段就是链接，DOI 里的括号（10.1016/S0140-6736(15)01225-8）
     // 也原样保留；裸写的链接按空白和中文标点截断，再去掉末尾不成对的右括号。
     const found = [...line.matchAll(/<(https?:\/\/[^>\s]+)>/g)].map(m => m[1]);

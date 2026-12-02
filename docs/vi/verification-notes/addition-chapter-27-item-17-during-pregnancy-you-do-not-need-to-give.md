@@ -1,0 +1,50 @@
+# Bổ sung: Mục 17, Phần 27 — Khi mang thai không cần cho mèo đi; nhờ người khác dọn khay cát mỗi ngày, nấu chín kỹ thịt và đeo găng khi tiếp xúc với đất
+
+2026-10-09. Issue #100 của độc giả: “Lời khuyên về việc nuôi thú cưng.” Người dùng quyết định không mở phần mới, mà bổ sung một số điểm có nguồn chính thức hoặc nghiên cứu gốc, đồng thời có thể chuyển thành hành động, vào các phần hiện có. Không viết về chi phí hoặc bảo hiểm. Đây là điểm liên quan đến thai kỳ.
+
+Bốn câu hỏi: ① Mang thai trong gia đình có nuôi mèo là chuyện thường gặp, người đọc có thể gặp tình huống này. ② “Mang thai thì phải cho mèo đi” là điều người đọc thực sự tin; mèo cũng là điều được nhắc đến nhiều nhất khi hỏi những phụ nữ mang thai trong nhóm đối chứng (xem Bảng 4 của Cook 2000 bên dưới). ③ Hành động này là mới: tìm các từ “toxoplasmosis”, “cat litter” và “keeping cats” trong toàn bộ nội dung các mục của sách không có kết quả nào (Mục 12, Phần 34 chỉ nhắc đến cát vệ sinh mèo như một nguyên liệu để trộn thuốc). ④ Có nguồn chính thức và nghiên cứu gốc.
+
+## 1. Trang Risk Factors của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ
+- URL: <https://www.cdc.gov/toxoplasmosis/risk-factors/index.html> (curl trực tiếp và curl qua proxy đều trả về 403. Dùng Chrome chạy không giao diện qua proxy để truy cập. Trang ghi “Updated: February 14, 2025.”)
+- Nguyên văn: “If you get infected with Toxoplasma for the first time while you are pregnant or just before your pregnancy, you can pass the infection to your baby.” “Most infected infants do not have symptoms at birth, but can develop serious symptoms later in life, such as blindness or mental disability” “Occasionally, infected newborns can have serious eye or brain damage at birth”
+- Nguyên văn (lời khuyên cho phụ nữ mang thai): “If possible, have someone else change cat litter. If no one else can, wear disposable gloves and wash your hands with soap and water afterwards.” “Keep cats indoors to prevent them from hunting other animals. This will reduce your cat's chances of becoming infected with Toxoplasma .” “Feed cats commercially prepared dry or canned food; do not feed cats raw or undercooked meats” “Do not adopt or handle stray cats, especially kittens. Do not get a new cat while you are pregnant or immunocompromised.”
+
+## 2. Trang Preventing Toxoplasmosis của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ
+- URL: <https://www.cdc.gov/toxoplasmosis/prevention/index.html> (Tương tự mục trên; truy cập bằng Chrome chạy không giao diện.)
+- Nguyên văn: “Change the cat litter box daily. The Toxoplasma parasite does not become infectious until 1 – 5 days after a cat shed it in its feces. By cleaning the litter box every day, you remove the feces before they become infectious.” “Rinse fruit and vegetables under running water.” “Wear gloves when gardening or when touching any soil or sand that may be contaminated with cat feces” “Do not drink unpasteurized goat's milk.”
+- Trang Causes của cùng website (<https://www.cdc.gov/toxoplasmosis/causes/index.html>, không đưa vào mục nguồn) ghi: “Kittens and cats can shed millions of parasites in their feces for as long as 3 weeks after infection. Mature cats previously infected with toxoplasmosis are less likely to shed Toxoplasma .” “Drinking water contaminated with Toxoplasma gondii” Ghi chú “mèo trưởng thành từng nhiễm bệnh ít có khả năng thải ký sinh trùng trở lại hơn” và đề cập đến “nước chưa qua xử lý” dựa trên nội dung này.
+- Trang riêng cho thai kỳ ban đầu của CDC, /toxoplasmosis/pregnancy/, đã bị gỡ (chuyển hướng đến archive.cdc.gov), nên không được trích dẫn.
+
+## 3. NHS: Toxoplasmosis
+- URL: <https://www.nhs.uk/conditions/toxoplasmosis/> (curl qua proxy trả về 200; “Page last reviewed: 25 August 2023”)
+- Nguyên văn: “If you get toxoplasmosis while you're pregnant it can cause miscarriage.” “avoid cat poo in cat litter and soil if you can, wearing gloves if you need to empty cat litter trays and washing your hands afterwards” “do not eat raw or undercooked meat, or cured meats like salami or parma ham” “do not have unpasteurised goats' milk or any products made from it” “You cannot catch toxoplasmosis from stroking a cat, having a cat as a pet or from coming into contact with someone who's got it.”
+
+## 4. Tài liệu phổ biến kiến thức y tế năm 2025 của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Trung Quốc (hướng dẫn chính thức trong nước có nhắc đến khay cát mèo)
+- URL: <https://www.chinacdc.cn/jkkp/crb/qtcr/202501/t20250103_303681.html> (curl trực tiếp trả về 200; cần Chrome chạy không giao diện để tìm trên website. Đơn vị cung cấp: Phòng Kiểm soát Bệnh truyền nhiễm, Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Trung Quốc; 2025-01-03.)
+- Nguyên văn: “准爸爸尽量承担清理猫砂盆任务，若准妈妈清理，务必戴手套，清理完毕后及时将手套和猫砂一起密封丢弃，并仔细洗手。保持猫砂盆的清洁，每天至少清理一次”“孕期科学养宠可留宠物在身边，但要加强管理和预防。若担忧或无法做好预防，可考虑寄养。”“孕早期感染，流产、死胎风险高”“家里没有宠物就不会感染弓形虫吗？ 不是，食用未煮熟食物、接触污染物品等也可能感染”“孕 前和 孕早期检测弓形虫抗体， 检测 阴性者孕中晚期复查”
+- Những nội dung không đưa vào: Bài viết cũng nói “người sắp mang thai có nuôi mèo nên đưa mèo đi xét nghiệm Toxoplasma trước khi mang thai” và “giảm tiếp xúc gần giữa phụ nữ mang thai với mèo; không để mèo liếm mặt hoặc tay.” Không tìm thấy khuyến nghị tương ứng cho ý thứ nhất từ các nguồn chính thức nước ngoài. Ý thứ hai không thống nhất với lời NHS rằng vuốt ve mèo không lây bệnh. Mục này chỉ giữ lại những điểm mà hai bên cùng thống nhất. Về xét nghiệm kháng thể, mục này chỉ ghi “hỏi bác sĩ khám thai”: quy trình sàng lọc thường quy khác nhau giữa các nước, chưa kiểm tra bằng chứng.
+- Tìm kiếm “弓形虫” trên website của Ủy ban Y tế Quốc gia (zs.kaipuyun.cn) chỉ cho ra các tiêu chuẩn chẩn đoán như WS/T 486—2015, Chẩn đoán bệnh Toxoplasma; tìm “猫砂” không có kết quả. Tìm “弓形虫” trong cơ sở dữ liệu chính sách gov.cn cũng không có kết quả.
+
+## 5. Nghiên cứu bệnh-chứng tại sáu trung tâm châu Âu, Cook 2000, BMJ
+- 题录：Europe PMC，PMID 10894691，DOI 10.1136/bmj.321.7254.142，321(7254):142-147；全文 PMC27431（Europe PMC fullTextXML 返回 500，改从 pmc.ncbi.nlm.nih.gov 带代理取 HTML）。
+- Nguyên văn: “A total of 252 infected women (cases) and 858 control women were enrolled”
+- Bảng 1: “Any cat in home 42 206 124 697 1.0 (0.7 to 1.5) 0.99” “Cleaning litter tray 26 214 65 748 1.3 (0.8 to 2.1) 0.37”
+- Bảng 2 (phân tích đa biến): “Raw/undercooked lamb * 3.13 (1.4 to 7.2) 0.007” “Contact with soil * 1.81 (1.2 to 2.7) 0.005”. Trong cùng bảng, khoảng tin cậy của “Raw/undercooked beef * 1.73 (1.1 to 7.2) 0.01” được ghi như vậy trong bản gốc và có vẻ là lỗi đánh máy; không sử dụng số liệu này.
+- Tóm tắt: “Contact with cats was not a risk factor. Between 30% and 63% of infections in different centres were attributed to consumption of undercooked or cured meat products and 6% to 17% to soil contact.”
+- Phần bàn luận: “Contact with cats, kittens, cats' faeces, or cats who hunt for food was not a risk factor for infection.” “Contact with cats is not a risk factor for infection as excretion of oocysts is limited to only a few weeks”
+- Hạn chế (cơ sở cho ghi chú): “This route of transmission, however, was not considered in detail at interview” (nói về rau diếp và rau sống chưa rửa sạch); “In all centres a large proportion of infection (14% to 49%) remained unexplained”; “All women and their interviewers were aware of the woman's infection status.” Vì nghiên cứu dựa vào hồi tưởng sau sự việc và cả người tham gia lẫn người phỏng vấn đều biết tình trạng nhiễm bệnh, mức bằng chứng được xếp loại B.
+- Bảng 4: Khi hỏi phụ nữ mang thai trong nhóm đối chứng cách phòng bệnh toxoplasmosis, 49% nhắc đến mèo, trong khi chỉ 6% nhắc đến tiếp xúc với đất. Điều này cho thấy người đọc thực sự tin rằng “cần tránh mèo”; nội dung này không đưa vào mục.
+
+## 6. Nghiên cứu nguy cơ lây truyền từ mẹ sang con, Dunn 1999, Lancet
+- 题录：Europe PMC，PMID 10359407，DOI 10.1016/s0140-6736(98)08220-8，353(9167):1829-1833。
+- Nguyên văn trong tóm tắt: “We analysed obstetric and paediatric data on 603 confirmed maternal toxoplasmosis infections. At least 564 women received antiparasitic drugs according to a standard protocol.” “The overall maternal-fetal transmission rate was 29% (95% CI 25-33), which masked a sharp increase in risk with duration of gestation from 6% at 13 weeks to 72% at 36 weeks. However, fetuses infected in early pregnancy were much more likely to show clinical signs of infection.” “women who seroconverted at 24-30 weeks of gestation carried the highest risk (10%) of having a congenitally infected child with early clinical signs”
+
+## Xếp mức bằng chứng
+- Mức bằng chứng B: Các con số về nguy cơ từ mèo và thịt chỉ dựa trên một nghiên cứu bệnh-chứng, dùng thông tin hồi tưởng nên có thể bị sai lệch. Lời khuyên dựa trên CDC, NHS và Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Trung Quốc; chưa có thử nghiệm đo mức giảm nhiễm bệnh nhờ làm theo các lời khuyên này. Không gắn nhãn “tranh cãi”: các cơ quan chính thức đều thống nhất về hướng khuyến nghị, còn kết quả “OR 1.3 khi dọn khay cát mèo” không có ý nghĩa thống kê trong nghiên cứu Cook không mâu thuẫn với lời khuyên ít tốn kém là nhờ người khác dọn hoặc đeo găng.
+- Mức lợi ích “trung bình”, dựa trên đánh giá: Với tiêu chí tỷ lệ tử vong, không có mức giảm tương đối để áp dụng. Hậu quả có thể là sảy thai, thai chết lưu, trẻ bị mù hoặc khuyết tật trí tuệ; đây là những hậu quả nghiêm trọng và không thể đảo ngược. Tuy nhiên, nhiễm mới trong thai kỳ vốn hiếm gặp và không có mức ảnh hưởng ở quy mô dân số, nên không xếp lợi ích là “lớn”. Chi phí gần như bằng không, hậu quả lại nghiêm trọng, nên cũng không xếp là “nhỏ”.
+- Nhãn chi phí: tiền=0 (nhờ người nhà dọn khay cát không tốn tiền; găng tay chỉ vài nhân dân tệ), thời gian=ít, ý chí=cần một chút (nấu chín kỹ thịt và đeo găng khi tiếp xúc với đất là thay đổi thói quen).
+
+## Không đưa vào
+- “Đưa mèo đi xét nghiệm Toxoplasma trước khi định có thai” và “giảm tiếp xúc gần với mèo trong thai kỳ”: chỉ Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Trung Quốc khuyến nghị; xem phần trên.
+- Có nên sàng lọc kháng thể Toxoplasma hay không: chỉ hướng dẫn người đọc hỏi bác sĩ khám thai, không đưa ra kết luận.
+- Chi phí và bảo hiểm thú cưng: người dùng đã quyết định không viết.

@@ -1,0 +1,90 @@
+# Handling the Pending Verification List: Sections 2, 3, and 4 (2026-10-14)
+
+This corresponds to Sections 2 and 3 of `全书审校待核清单-2026-10-14.md`. The list has no items for Section 4, and none of the three sections appears under “Newly reported during re-review.”
+
+## Section 2
+
+### Article 1 remark: “The difference is no longer significant when calculated another way”
+- Checked: Nåsell 2010 abstract, Europe PMC PMID 20516308, <https://doi.org/10.2106/JBJS.I.00627>
+- Original text: “The proportion of patients with at least one postoperative complication was significantly larger in the control group … (38% and 20%, respectively; p = 0.048)” “A secondary analysis showed that the odds of having a complication were 2.51 times (95% confidence interval, 0.96 to 6.9 times) higher … but this difference was not significant.”
+- Action: Verified. The remark was changed to: “The authors recalculated the result as an odds ratio, and the difference was no longer significant (OR 2.51, 95% CI 0.96–6.9).”
+
+### Article 3 remark: Varenicline side effects; do not abruptly stop nicotine replacement
+- Checked: Full text of Cochrane CD006103.pub8 (PMC10169257); DailyMed NicoDerm CQ instructions <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93b2d1b9-83c1-40b5-b6af-90c38c8d6cef>
+- Original text: “people randomised to receive varenicline were more likely to report experiencing nausea (RR 2.61, 95% CI 2.44 to 2.80 …), insomnia (RR 1.37, 95% CI 1.27 to 1.47 …), abnormal dreams (RR 1.82 …” “The most common unwanted effect of varenicline is nausea, but this is mostly at mild or moderate levels and usually clears over time.” Instructions: “use according to the following 10-week schedule: STEP 1 STEP 2 STEP 3 Use one 21 mg patch/day Use one 14 mg patch/day Use one 7 mg patch/day Weeks 1-6 Weeks 7-8 Weeks 9-10”
+- Action: The side-effect information was verified, and the figures were added to the benefits section. No supporting original text was found for “People with a psychiatric history should tell their doctor” (the review included trials involving people with psychiatric histories, but did not say they should inform their doctor), so this was identified as the author’s recommendation. “Don’t stop suddenly on your own; reduce the dose as your doctor says” was changed to “Taper the patch step by step according to its instructions or your doctor’s advice before stopping.” The DailyMed instructions were added to the sources, and the stepwise regimen was added to the benefits section.
+
+### Article 6 remark: WHO recommendation, inclusion in UK stop-smoking services, and the source for “intoxicating e-cigarettes”
+- Checked: WHO news, 2023-12-14 <https://www.who.int/news/item/14-12-2023-urgent-action-needed-to-protect-children-and-prevent-the-uptake-of-e-cigarettes>; UK Department of Health and Social Care press release, 2023-04-11 <https://www.gov.uk/government/news/smokers-urged-to-swap-cigarettes-for-vapes-in-world-first-scheme>; Legal Daily article reprinted by the Supreme People’s Procuratorate <https://www.spp.gov.cn/spp/zdgz/202110/t20211011_531831.shtml>
+- Original text: WHO: “E-cigarettes as consumer products are not shown to be effective for quitting tobacco use at the population level.” “it is not recommended that governments permit sale of e-cigarettes as consumer products in pursuit of a cessation objective.” “should … regulate the products as medicines” “Whilst long-term health effects are not fully understood” “E-cigarettes have been allowed on the open market and aggressively marketed to young people.” UK: “almost 1 in 5 of all smokers in England will be provided with a vape starter kit alongside behavioural support” “One million smokers will be encouraged to swap cigarettes for vapes”. Supreme People’s Procuratorate: “这种‘上头’电子烟内含有被国家整类列管的合成大麻素成分”。
+- Action: The original sources did not say exactly what the remark claimed. WHO says that e-cigarettes sold as ordinary consumer products have not been shown to help people quit smoking at population level; it does not recommend that governments allow their sale for smoking cessation, and says they should be regulated as medicines if used for that purpose. This is not a blanket statement that e-cigarettes are “not recommended as a way to quit.” “The UK included them in stop-smoking services” was changed to refer to England’s 2023 “swap cigarettes for vapes” scheme. All three sources were added to the sources section.
+
+### Article 8: Dose-response relationships for oral and esophageal cancer; greater danger from betel quid with tobacco
+- Checked: The IARC Volume 100E PDF (monographs.iarc.who.int) was available on this machine only as an HTML shell; NCBI Bookshelf showed a CAPTCHA, so neither could be retrieved. Used three meta-analyses on Europe PMC instead: Guha 2014 <https://doi.org/10.1002/ijc.28643>, Akhtar 2013 <https://doi.org/10.1007/s10552-012-0113-9>, Shah 2025 <https://doi.org/10.1158/1055-9965.EPI-24-1502>
+- Original text: Guha: “The meta-relative risk (mRR) for oral/oropharyngeal cancer in the Indian subcontinent was 2.56 (95%CI, 2.00-3.28; 15 studies) for BQ-T and 7.74 (95%CI, 5.38-11.13; 31 studies) for BQ+T; in Taiwan, China, the mRR for BQ-T was 10.98 (95%CI, 4.86-24.84; 13 studies).” “the risk of oral/oropharyngeal cancer increased with increasing daily amount and duration (years) of chewing BQ in India and Taiwan, China.” Akhtar: “adjusted main-effect summary OR(RE) = 3.05; 95 % CI 2.41, 3.87” “adjusted additive interaction-effect summary OR(RE) = 6.79; 95 % CI 4.71, 9.79”. Shah: “reduced head and neck cancer risk following cessation of betel quid use with (RR = 0.66; 95% CI, 0.54-0.81) or without tobacco (RR = 0.73; 95% CI, 0.56-0.95)” “Long-term cessation (≥20 years) conferred substantial benefits (RR = 0.37; 95% CI, 0.22-0.61”
+- Action: The dose-response relationship, esophageal cancer, and lower risk after quitting were verified. The figures were added to the benefits section, and all three papers to the sources. The claim that “betel quid with tobacco is more dangerous” was narrowed to match the original: the higher risk with added tobacco appeared only in data from the Indian subcontinent; in Taiwan, betel quid without tobacco was also associated with high risk (10.98). The remark was revised accordingly.
+
+### Article 10: The title’s “replace missing teeth promptly” is supported only by association; “round-head electric toothbrushes have the most certain evidence”
+- Checked: Abstracts of Yaacob 2014 (CD002281.pub3) and Deacon 2010 (CD004971.pub2), Europe PMC
+- Original text: Yaacob: “rotation oscillation (27 trials) … The greatest body of evidence was for rotation oscillation brushes which demonstrated a statistically significant reduction in plaque and gingivitis at both time points.” Deacon: “Due to the dearth of trials assessing the same mode of action, no definitive conclusions can be stated regarding the superiority of one mode of powered toothbrush over any other.”
+- Action: “Most certain” was changed to match the source: “Most trials (27); significant reductions in dental plaque and gingivitis were observed at both short- and long-term follow-up.” No study measured whether replacing missing teeth reduces mortality, so the remark now says: “The recommendation to replace missing teeth is based on their impact on eating; this is the author’s judgment.” The title was unchanged and listed in the report.
+
+### Article 11: Claims in the Ekelund 2019 remark
+- Checked: Full text of Ekelund 2019 (PMC6699591)
+- Original text: “individual level data from eight studies (n=36 383; mean age 62.6 years; 72.8% women), with median follow-up of 5.8 years” “We attempted to minimise bias from reverse causation by excluding all deaths within the first two years in sensitivity analyses. The hazard ratios were materially unchanged … However, bias from reverse causation might persist.”
+- Action: “Short follow-up; participants were older on average” was verified, and the figures were added to the benefits section. The source does not say “the true benefit is not as large as 0.52-fold” (results were materially unchanged after deaths in the first two years were excluded; it only says the bias might persist). This was changed to “The effect may be overstated; this is the book’s inference,” and the authors’ sensitivity analysis was described in the benefits section.
+
+### Article 30: Chaoshan, Taihang Mountains, esophageal cancer, and drinking while very hot
+- Checked: A Europe PMC search for Chaoshan/Shantou/Taihang with hot/temperature and esophageal found only case reports and passing mentions in introductions to imaging studies, not original research on the relationship between hot food or drink and esophageal cancer in those regions. Replaced with the nationwide Chinese cohort study Yu 2018 (China Kadoorie Biobank) <https://doi.org/10.7326/M17-2000>
+- Original text: “those who drank burning-hot tea and 15 g or more of alcohol daily had the greatest risk for esophageal cancer (hazard ratio [HR], 5.00 [95% CI, 3.64 to 6.88]). Likewise, the HR for current smokers who drank burning-hot tea daily was 2.03 (CI, 1.55 to 2.67).” “Drinking tea at high temperatures is associated with an increased risk for esophageal cancer when combined with excessive alcohol or tobacco use.” The reference group was “participants who drank tea less than weekly and consumed fewer than 15 g of alcohol daily”.
+- Action: The claim about Chaoshan and the Taihang Mountains could not be verified and was removed. It was replaced in the remark with Chinese data from Yu 2018, and the source was added to the sources section.
+
+### Article 31: Claim in the remark
+- Checked: Lindqvist 2016 abstract, PMID 26992108
+- Original text: “Women with active sunlight exposure habits experience a lower mortality rate than women who avoid sun exposure; however, they are at an increased risk of skin cancer.”
+- Action: “Sun exposure increases the risk of skin cancer” was verified and changed to “The paper’s authors also state that women who regularly spend time in the sun have a higher risk of skin cancer.” “People who avoid the sun may already be frail or reluctant to go outdoors” was not in the abstract and was marked as the author’s speculation.
+
+### Article 33: Spicy food may worsen gastroesophageal reflux, hemorrhoids, and irritable bowel syndrome
+- Checked: No official or meta-analysis source that could be verified word for word was found.
+- Action: This is a common-sense reminder. “Will worsen” was changed to “may worsen” and identified as the author’s experience.
+
+### Article 35: The “three or four a day” threshold; the U.S. Dietary Guidelines removed the cholesterol limit
+- Checked: 2015–2020 U.S. Dietary Guidelines PDF <https://www.dietaryguidelines.gov/sites/default/files/2019-05/2015-2020_Dietary_Guidelines.pdf> (text extracted verbatim with pdftotext); Drouin-Chartier 2020 BMJ abstract <https://doi.org/10.1136/bmj.m513>
+- Original text: Guidelines: “The Key Recommendation from the 2010 Dietary Guidelines to limit consumption of dietary cholesterol to 300 mg per day is not included in the 2015 edition, but this change does not suggest that dietary cholesterol is no longer important to consider when building healthy eating patterns. As recommended by the IOM, individuals should eat as little dietary cholesterol as possible while consuming a healthy eating pattern.” Drouin-Chartier: “consumption of at least one egg per day was not associated with incident cardiovascular disease risk … (hazard ratio … 0.93, 95% confidence interval 0.82 to 1.05)” “an increase of one egg per day was not associated with cardiovascular disease risk (pooled relative risk 0.98, 95% confidence interval 0.93 to 1.03” “moderate egg consumption (up to one egg per day) is not associated with cardiovascular disease risk overall”
+- Action: The original Guidelines said something different: they removed the limit but still advised eating as little dietary cholesterol as possible. The remark was completed to reflect the original. “You need not worry about one egg a day” was narrowed, based on Drouin-Chartier, to “no association with cardiovascular disease was observed” (the study examined cardiovascular disease, not all-cause mortality). The paper was added to the benefits and sources sections. “Other studies found no association between eggs and mortality” was changed to “association with cardiovascular disease.” In the plain-language summary, “just don’t eat three or four every day” was removed and replaced with the statement supported by the benefits section. The “three or four” threshold had no research basis and was identified in the remark as the author’s judgment. The title was unchanged and listed in the report.
+
+### Article 36: Sudden deaths in Japanese bathtubs
+- Checked: Japan Consumer Affairs Agency advisory <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_084/>; Ukai 2020 abstract
+- Original text: “「浴槽内での及び浴槽への転落による溺死及び溺水」による死亡者数は、令和6年に7,776人となっています。” “暖かい室内と寒い脱衣所や浴室との温度差などによる急激な血圧の変動や、熱いお湯をはった浴槽内に長くつかることによる体温上昇での意識障害などが挙げられています。” Ukai: “A total of 30 076 participants aged 40-59 years”
+- Action: The source describes “drowning in a bathtub,” not “sudden death,” and the statistics are not age-specific. “Many older people die suddenly in bathtubs each year” was changed to “7776 people drowned in bathtubs in 2024,” with the agency’s listed causes added. The study participants’ ages, 40 to 59, were also added to the benefits section.
+
+### Article 39: “The only proven way to shift the body clock”
+- Checked: Czeisler 1990 abstract, PMID 2325721; Section 8 of docs/生物钟和夜班.md
+- Original text: The abstract only says “maladaptation … can be treated effectively with scheduled exposure to bright light at night and darkness during the day”; it does not say “the only.” The long-form article also does not say “the only.”
+- Action: “The only” could not be verified and was changed to “the latter has actually shifted the body clock in an experiment.” The CLAUDE.md directory overview also says “the only proven way to really shift the clock.” I was not authorized to change that file, so this was referred to the main task.
+
+### Article 44: The measure used for the Swedish data
+- Checked: Full text of Mubanga 2017 (PMC5693989); Mubanga 2019 abstract
+- Original text: “In single- and multiple-person households, dog ownership (13.1%) was associated with lower risk of death, HR 0.67 (95% CI, 0.65-0.69) and 0.89 (0.87-0.91)” Full text: “Dog ownership was inversely associated with … all-cause mortality (adjusted HR 0.80, 95% CI, 0.79–0.82” Adjustment variables: “sex, marital status, presence of children in the home, population density, area of residence, region of birth, income and latitude”. After a heart attack in the 2019 study: “HR 0.67 (95% CI, 0.61 to 0.75) for those who lived alone, and HR of 0.85 (95% CI, 0.80 to 0.90) for those living with a partner or a child”; after a stroke, 0.73 and 0.88.
+- Action: Verified. All figures already in the benefits section matched the sources. Added the combined HR of 0.80 for the whole population.
+
+## Section 3
+
+### Article 2 remark: “It only works when combined with morning light”
+- Checked: Full text of Phillips 2017 (PMC5468315)
+- Original text: “A mathematical model … was used to demonstrate that Irregular vs. Regular group differences in circadian timing were likely primarily due to their different patterns of light exposure.” “our results suggest this could be treated in undergraduates through light interventions used to advance circadian rhythms” “light-based interventions may be therapeutically effective”
+- Action: The source does not say “morning,” and no intervention trial was conducted; “only works” overstates the evidence. It was changed to: “The researchers used a model to estimate … and suggested that light could be tried to adjust the timing, but they did not test this in a trial. The suggestion to get more daylight outdoors is an inference from their model.”
+
+### Article 8: The title’s “e-ink screen” was not studied
+- Checked: Full text of Chang 2015 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4313820/>
+- Original text: “comparing the effects of reading before bedtime using a light-emitting eReader (LE-eBook) with reading a printed book by reflected light” “reading an LE-eBook (iPad …) in otherwise very dim room light for ∼4 h before bedtime for five consecutive evenings” “the LE-eBook was set to maximum brightness throughout the 4-h reading session”
+- Action: The title was expanded to “If you read, choose a paper book or an e-ink screen with its light off.” The remark clarifies that e-ink screens were not studied; treating an unlit e-ink screen like a paper book is inferred from the fact that paper books use reflected light, and there are no data for illuminated screens. The benefits section now includes the experimental conditions: iPad, maximum brightness, about four hours, for five consecutive nights.
+
+### Article 18: The title says “sunlight,” but the evidence concerns bright-light therapy
+- Checked: Golden 2005 is a meta-analysis of bright-light therapy; it contains no study of sunlight.
+- Action: The remark now says: “Those studies used special light-therapy lamps, not sunlight. Recommending going outdoors in daylight is an inference from the light-therapy research.” The title was unchanged and listed in the report.
+
+### Article 23: “Smashing things” is not in the benefits section
+- Checked: Kjærvik 2024 abstract, PMID 38518585
+- Original text: “others focus on increasing arousal (e.g., hitting a bag, jogging, cycling)” “These findings do not support the ideas that venting anger or going for a run are effective anger management activities.”
+- Action: The original gives hitting a punching bag, jogging, and cycling as examples. The remark now says: “This study did not test smashing things on its own. It raises arousal like hitting a punching bag, so grouping it with the same activities is the author’s inference.” The title was unchanged and listed in the report.

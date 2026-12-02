@@ -1,0 +1,42 @@
+# Phần 29 “Sau khi gặp biến cố lớn” · Hồ sơ kiểm chứng (2026-09-09)
+
+Nguồn yêu cầu: Nguyên văn lời độc giả: “Tôi thấy vẫn còn thiếu vài thứ, chẳng hạn khi cuộc đời gặp biến cố lớn hoặc người thân qua đời thì phải làm gì; có người vì chuyện đó mà bị trầm cảm.”
+
+Nội dung đã có: Chủ đề này nằm rải rác ở ba chỗ, nhưng không chỗ nào nói về tình huống này. Mục 25 Phần 1 nói về hạn chế phương tiện gây chết người và 12356; Mục 19 Phần 3 nói về vận động và ánh sáng khi tâm trạng xuống thấp; Mục 7 Phần 22 nói về liều lượng vận động để chống trầm cảm; toàn bộ Phần 25 nói về thủ tục và tiền bạc sau khi một người qua đời. Sách chưa đề cập đến rủi ro sức khỏe của việc mất người thân, khoảng thời gian rủi ro tăng cao, khi nào nên đi khám, tỷ lệ tử vong sau khi thất nghiệp và ly hôn, hay cách sắp xếp chăm sóc cho trẻ có cha mẹ qua đời.
+
+Quyết định (đã được người dùng xác nhận): **Mở Phần 29 mới**, đặt trong tệp `book/29-遭遇重大打击之后.md`. Phương án còn lại là chia nội dung vào Phần 3, 25 và 1, nhưng không chọn: các mục này cùng nói về “khoảng thời gian” — 24 giờ đầu, tuần đầu, tháng đầu và sáu tháng đầu. Chia nhỏ sẽ làm mất mạch thời gian này, đồng thời khiến độc giả khó tìm khi cần.
+
+## Mười một mục được đưa vào và nguyên văn nguồn của từng mục
+
+Đã đối chiếu lần lượt nguyên văn tóm tắt của từng bài qua phản hồi REST của Europe PMC (`abstractText` trong `resultList.result`). Các con số và khoảng tin cậy được chép nguyên dạng, không dùng nguồn dẫn lại.
+
+| Mục | Nguồn | Con số chính đã kiểm tra |
+|---|---|---|
+| 1 | Mostofsky 2012 Circulation；Carey 2014 JAMA Intern Med | Nghiên cứu bệnh-chứng lồng trong đoàn hệ gồm 1.985 ca nhồi máu cơ tim: tỷ lệ khởi phát nhồi máu tăng 21,1 lần (13.1–34.1) trong 24 giờ sau khi một người quan trọng qua đời; nguy cơ tuyệt đối là 1/1394 ở người có nguy cơ 10 năm 5%, và 1/320 ở người có nguy cơ 20%. Nghiên cứu tại Anh: trong 30.447 người mất bạn đời và 83.588 người đối chứng, tỷ lệ nhồi máu cơ tim hoặc đột quỵ trong 30 ngày là 0,16% so với 0,08%, IRR 2.20 (1.52–3.15). |
+| 2 | Fang 2012 NEJM | Thụy Điển, 6,07 triệu người: trong tuần đầu sau khi được chẩn đoán ung thư, RR tự tử là 12.6 (8.6–17.8), và 3.1 trong năm đầu; tử vong do tim mạch là 5.6 (5.2–5.9) trong tuần đầu và 3.3 trong bốn tuần đầu. |
+| 3 | Roelfs 2011 Soc Sci Med | 42 nghiên cứu, hơn 20 triệu người: HR tử vong do mọi nguyên nhân trung bình ở người thất nghiệp là 1.63; ở các nghiên cứu đã hiệu chỉnh hành vi sức khỏe, HR trung bình thấp hơn 24%. |
+| 4 | Erlangsen 2017 JAMA Psychiatry；Pitman 2014 Lancet Psychiatry | Đan Mạch, 6,7 triệu người: trong vòng 5 năm sau khi bạn đời tự tử, IRR mắc rối loạn tâm thần mới là 1.8 ở nam và 1.7 ở nữ (so với dân số nói chung); so với người mất bạn đời vì nguyên nhân khác, lần lượt là 1.7 ở nam và 2.0 ở nữ. |
+| 5 | Moon 2011 PLoS ONE；Shor 2012 Demography | 15 đoàn hệ, 2,26 triệu người: RR là 1.41 (1.26–1.57) ở người mất bạn đời chưa đủ 6 tháng, và 1.14 sau 6 tháng; ở nam là 1.23, nữ 1.04 (không có ý nghĩa thống kê). Một phân tích khác gồm 123 nghiên cứu, hơn 500 triệu người: HR 1.23, nam 1.27, nữ 1.15. |
+| 6 | Li 2014 PLoS Med | Hơn 7,3 triệu người ở ba nước Bắc Âu, trong đó 189,094 người mất người thân trước 18 tuổi: tỷ số tử vong do mọi nguyên nhân là 1.50 (1.43–1.58); là 1.84 sau khi cha hoặc mẹ qua đời vì nguyên nhân không tự nhiên, và 1.33 sau khi qua đời vì nguyên nhân tự nhiên. |
+| 7 | Lundorff 2017 J Affect Disord；Prigerson 2009 PLoS Med；Shear 2005 JAMA | Tỷ lệ gộp mắc rối loạn đau buồn kéo dài là 9.8% (6.8–14.0); tiêu chuẩn chẩn đoán gồm khao khát người đã mất và ít nhất 5 trong 9 triệu chứng, vẫn kéo dài ít nhất 6 tháng sau khi người đó qua đời và gây suy giảm chức năng. Tỷ lệ đáp ứng với điều trị chuyên biệt là 51%, so với 28% với trị liệu tâm lý liên cá nhân (P=0.02); số người cần điều trị là 4.3. |
+| 8 | Currier 2008 Psychol Bull；Wittouck 2011 Clin Psychol Rev；Bonanno 2002 JPSP | 61 nghiên cứu có nhóm đối chứng: hiệu quả nhỏ khi kết thúc điều trị, không có lợi ích đáng kể khi theo dõi; can thiệp chỉ tuyển người khó thích nghi có hiệu quả tương đương các liệu pháp tâm lý khác. 14 RCT: điều trị có hiệu quả, phòng ngừa không hiệu quả. Nghiên cứu tiến cứu 205 người: trong 5 kiểu phản ứng, khả năng phục hồi là kiểu phổ biến nhất. |
+| 9 | Sbarra 2011 Perspect Psychol Sci | 32 nghiên cứu tiến cứu, hơn 6,5 triệu người, 11 quốc gia: nguy cơ chết sớm tăng đáng kể ở người ly thân hoặc ly hôn; mức tăng lớn hơn ở nam giới và người trẻ tuổi. **Tóm tắt nguyên bản chỉ nêu chiều hướng và so sánh giữa các nhóm, không có HR gộp để trích dẫn, nên mục này không ghi hệ số tăng.** |
+| 10 | 国卫医政发〔2026〕8 号 | Đường dây nóng 12356 phối hợp với 110, 12355 phối hợp với 12356; đến năm 2030, hơn 80% thôn và cộng đồng có phòng tư vấn tâm lý, mỗi huyện (quận) có ít nhất một bệnh viện cung cấp dịch vụ khám tâm lý, mỗi tỉnh xây dựng nền tảng 12356 cấp tỉnh. |
+| 11 | Kinh nghiệm tác giả + cùng văn bản kế hoạch | “Ba tháng” là ngưỡng do tác giả đặt ra, không có tài liệu nghiên cứu hỗ trợ, nên xếp cấp C; kế hoạch liệt kê “biến cố gia đình, thất nghiệp, nghỉ học” là các nguy cơ khủng hoảng tâm lý mà cộng đồng cần chủ động phát hiện. |
+
+## Một số quyết định khi viết
+
+- **Không viết rằng ICD-11 / DSM-5-TR đã đưa rối loạn đau buồn kéo dài vào danh mục.** Lundorff 2017 viết “expected to be included in the forthcoming ICD-11”, còn Prigerson 2009 viết “proposed for DSM-V and ICD-11”; cả hai chỉ nói “đề xuất/dự kiến”. Tệp gốc ICD-11 hoặc DSM-5-TR để đối chiếu từng chữ không có trên máy, nên nội dung được sửa thành: “Các tài liệu khác nhau gọi tình trạng này là đau buồn phức tạp hoặc rối loạn đau buồn kéo dài; thời gian cần có tùy theo tiêu chuẩn (6 hoặc 12 tháng). Đừng tự đặt mốc tháng; hãy đi khám nếu tình trạng ảnh hưởng đến ăn, ngủ, làm việc hoặc chăm sóc con cái.” Cách viết này tránh khẳng định điều chưa kiểm chứng.
+- **Mục 6 xếp cấp B, không phải A.** Li 2014 là đoàn hệ toàn dân ở ba nước, bản thân các con số có thể đạt cấp A. Hạ xuống B vì chưa có thử nghiệm trực tiếp chứng minh mối liên hệ từ “tỷ lệ tử vong cao hơn 50%” đến “nói thật với trẻ, để trẻ tham gia lễ tiễn biệt, đừng đưa trẻ đi nơi khác”; đây là suy rộng.
+- **Mức lợi ích của Mục 9 xếp “trung bình”, không phải “cao”.** Theo ngưỡng của dự án, cần xét mức giảm tương đối, nhưng bài gốc không có tỷ số gộp để áp dụng, chỉ có chiều hướng và so sánh nhóm. Quy tắc yêu cầu dùng nhận định và nêu lý do khi không đủ số liệu; ở đây xếp trung bình vì “chỉ có chiều hướng”.
+- **Mục 8 dùng cách tính theo tiền.** Tác dụng thực tế là “trước mắt chưa phải trả khoản tư vấn này”, nên lợi ích thuộc nhóm tiết kiệm tiền. Kết quả sức khỏe của đau buồn được tính ở Mục 7.
+- **Chủ đề không đưa vào:** số ngày nghỉ tang (văn bản Bộ Lao động 劳总薪字〔1980〕29 号). Tìm trong Cơ sở dữ liệu Văn bản Chính sách Quốc vụ viện với `searchfield=title`, bằng các cụm 「丧假」「婚丧假」「请婚丧假」「职工探亲待遇」, không có kết quả. Cơ sở dữ liệu này chỉ thu thập văn bản hiện hành của hệ thống Quốc vụ viện; thông báo năm 1980 của Bộ Lao động trước đây không nằm trong đó. Trên máy cũng không tìm được toàn văn chính thức để đối chiếu từng chữ, nên không đưa chủ đề này vào theo quy tắc của dự án.
+
+## Các con số và tệp đã đồng bộ
+
+- `README.md`: thêm một hàng vào bảng câu hỏi và thêm Phần 29 vào danh sách chương; cập nhật số mục trong huy hiệu và phần nội dung từ 440 thành **451**, cấp độ bằng chứng từ A 282·B 110·C 48 thành **A 290·B 112·C 49**, số liên kết từ 845 thành **865**, và số mục theo mức đáng tiền từ 78/219/143 thành **80 (18%)/225 (50%)/146 (32%)**; trong phần “Cách đọc”, đổi “282 mục” thành 290 và “78 mục” thành 80; đổi “chia thành 28 tệp” thành 29.
+- `index.html`: đồng bộ meta description, og:description, twitter:description, `numberOfPages` trong JSON-LD, dòng “toàn sách có 28 phần và 440 mục”, và dòng bên thanh bên “28 tệp trong book/”.
+- `tools/og.html` và `og.png`: sau khi cập nhật ba con số về tổng số mục, số mục cấp A và số liên kết, chụp lại ảnh theo lệnh trong chú thích của tệp.
+- `CLAUDE.md`: thêm Phần 29 vào phần giới thiệu cấu trúc thư mục.
+
+Cách kiểm tra lại số liệu: Đếm lại toàn bộ sách theo đúng quy tắc `parse()` trong `index.html` (`cs = 钱 + 时间 + 毅力`; 0/少·少/中·否/些 được tính lần lượt là 0/1/2; 收益=大 và cs=0 là “rất cao”, cs≤2 là “cao”, 收益=中 và cs=0 là “cao”, các trường hợp còn lại là “thường”) cho kết quả 451 mục, A 290·B 112·C 49, rất cao 80·cao 225·thường 146, 43 mục có tranh luận, 36 TODO và 865 liên kết `http(s)` trong các dòng `- 来源：` và `- 备注：`. Tổng ba mức đáng tiền và tổng A/B/C đều bằng 451, nên các con số khớp nhau.

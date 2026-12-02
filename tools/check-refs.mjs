@@ -1,5 +1,5 @@
 // 交叉引用对照表：把正文里每一处「第 X 条」引用解析成它实际指向的条目标题，
-// 写进 docs/引用对照.md。那份文件入库，所以插入或删除条目导致引用指向变化时，
+// 写进 docs/cn/cross-references.md。那份文件入库，所以插入或删除条目导致引用指向变化时，
 // git diff 会直接把变化摆出来——条号没动而标题变了，就是错位。
 //
 //   node tools/check-refs.mjs            # 重新生成对照表（sync-stats.mjs 会自动调用）
@@ -12,11 +12,9 @@
 // 注意：切行一律用 /\r?\n/，不能用 '\n'。book/ 下的文件行尾不统一（有 CRLF 有 LF），
 // 而 JS 正则的 . 不匹配 \r（CR 也算行终止符，这点和 Python、Perl 不一样），
 // 留着 \r 会让 /^### (\d+)\. (.*)$/ 在 CRLF 文件上一条都匹配不到。
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
-import { resolve, dirname, basename } from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+import { writeFileSync } from 'node:fs';
+import { resolve, basename } from 'node:path';
+import { ROOT, BOOK_DIR, DOCS_DIR, CITATION_TABLE, chapterFiles, guideFiles, read } from './lib/book.mjs';
 const CHECK_ONLY = process.argv.includes('--check');
 
 // 节内的裸引用（「见第 8 条」）只在这几个栏位里找：来源栏里的「第 N 条」几乎都是
@@ -26,20 +24,20 @@ const FIELDS = /^- (说人话|收益|备注|成本)：/;
 // book/26 第 103 条那处「日志留存见第 11 节第 16 条」就写在来源栏里，差点漏掉。
 const CROSS_FIELDS = /^- (说人话|收益|备注|成本|来源)：/;
 
-const files = readdirSync(resolve(ROOT, 'book')).filter(f => /^\d\d-.*\.md$/.test(f)).sort();
+const files = chapterFiles();
 // docs/ 下的长文也扫。它们和节首引言一样，长期不在扫描范围内：条号被顺延撞歪时
 // --check 照常显示通过，对照表的 diff 里也看不到这些引用。2026-09-21 清点时
 // 三篇长文里有 23 处「第 X 节第 Y 条」，一处都没被查过。
 // 只取 docs/ 根下的 .md。子目录 docs/核实记录/ 不扫：那些文件记的是当时的核实过程，
 // 里面的条号是历史状态，不该跟着正文走。对照表自己也排除掉。
-const docs = readdirSync(resolve(ROOT, 'docs')).filter(f => f.endsWith('.md') && f !== '引用对照.md').sort();
+const docs = guideFiles();
 
 // 先把每节的条目标题读出来：sections[节号] = { file, titles: { 条号: 标题 } }
 const sections = new Map();
 for (const f of files) {
-  const num = Number(f.slice(0, 2));
+  const num = Number(basename(f).slice(0, 2));
   const titles = new Map();
-  for (const line of readFileSync(resolve(ROOT, 'book', f), 'utf8').split(/\r?\n/)) {
+  for (const line of read(f).split('\n')) {
     const m = /^### (\d+)\. (.*)$/.exec(line);
     if (m) titles.set(Number(m[1]), m[2].trim());
   }
@@ -77,14 +75,14 @@ let total = 0;
 
 // 扫描单元：book/ 下每节一个，docs/ 下每篇长文一个。
 const targets = [
-  ...files.map(f => ({ f, dir: 'book', isDoc: false })),
-  ...docs.map(f => ({ f, dir: 'docs', isDoc: true })),
+  ...files.map(f => ({ f, isDoc: false })),
+  ...docs.map(f => ({ f, isDoc: true })),
 ];
 
-for (const { f, dir, isDoc } of targets) {
-  const num = isDoc ? 0 : Number(f.slice(0, 2));
+for (const { f, isDoc } of targets) {
+  const num = isDoc ? 0 : Number(basename(f).slice(0, 2));
   const self = isDoc ? null : sections.get(num);
-  const lines = readFileSync(resolve(ROOT, dir, f), 'utf8').split(/\r?\n/);
+  const lines = read(f).split('\n');
   const rows = [];
   // cur 是当前所在条目的条号，0 表示还没进条目（book 的节首引言、docs 的任何位置）。
   // unit 是「出处」列显示的名字：条目写「第 N 条」，节首写「节首」，长文写最近的小标题。
@@ -231,7 +229,7 @@ for (const { f, dir, isDoc } of targets) {
 
   if (!rows.length) continue;
   total += rows.length;
-  out.push(`## ${isDoc ? 'docs/' : ''}${basename(f, '.md')}\n`);
+  out.push(`## ${isDoc ? `${DOCS_DIR}/` : ''}${basename(f, '.md')}\n`);
   out.push('| 出处 | 引用 | 指向的条目 | 引用处的上下文 |');
   out.push('| --- | --- | --- | --- |');
   for (const r of rows) {
@@ -251,7 +249,7 @@ const body = [
   '摊开写在这里并入库：改完条目重新生成，`git diff` 里凡是条号没动而标题变了的，',
   '就是被顺延撞歪的引用。',
   '',
-  '扫描范围：`book/` 下每节的条目正文和节首引言，加上 `docs/` 下的长文。长文里没有',
+  `扫描范围：\`${BOOK_DIR}/\` 下每节的条目正文和节首引言，加上 \`${DOCS_DIR}/\` 下的长文。长文里没有`,
   '「本节」，裸的「第 N 条」一律当法条跳过，所以长文引用要写全「第 X 节第 Y 条」。',
   '「出处」列里，条目写「第 N 条」，节首写「节首」，长文写最近的那个小标题。',
   '',
@@ -317,5 +315,5 @@ if (CHECK_ONLY) {
   process.exit(bad ? 1 : 0);
 }
 
-writeFileSync(resolve(ROOT, 'docs/引用对照.md'), body, 'utf8');
-console.log(`已写入 docs/引用对照.md，共 ${total} 处引用`);
+writeFileSync(resolve(ROOT, CITATION_TABLE), body, 'utf8');
+console.log(`已写入 ${CITATION_TABLE}，共 ${total} 处引用`);

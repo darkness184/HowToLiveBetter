@@ -6,7 +6,7 @@ import { resolve, dirname, posix } from 'node:path';
 import { zip } from '../lib/zip.mjs';
 import { Marked, Tokenizer } from 'marked';
 import { splitLongItems } from '../lib/split-items.mjs';
-import { ROOT, REPO, SITE, TITLE, read, readBook, gitCommit, buildStamp, stripBackLink } from '../lib/book.mjs';
+import { ROOT, REPO, FORK, SITE, TITLE, BOOK_README, read, readBook, gitCommit, buildStamp, stripBackLink } from '../lib/book.mjs';
 
 const OUT = resolve(ROOT, process.argv[2] ?? 'dist/HowToLiveBetter.epub');
 const RELEASE = `${REPO}/releases/download/epub-latest/HowToLiveBetter.epub`;
@@ -25,17 +25,17 @@ const contentsMd = book.contentsMd.replace(/^## 目录/, '# 各节简介');
 // ---------- 页面清单 ----------
 // 每页：xhtml 文件名、来源 md 的仓库路径（用来解析相对链接）、md 正文
 const pages = [
-  { file: 'front.xhtml', src: 'README.md', title: '前言', md: `# ${TITLE}\n\n${description}\n\n${frontMd}` },
-  { file: 'contents.xhtml', src: 'README.md', title: '各节简介', md: contentsMd },
+  { file: 'front.xhtml', src: BOOK_README, title: '前言', md: `# ${TITLE}\n\n${description}\n\n${frontMd}` },
+  { file: 'contents.xhtml', src: BOOK_README, title: '各节简介', md: contentsMd },
   ...bookFiles.map((src, i) => ({ file: `ch${String(i + 1).padStart(2, '0')}.xhtml`, src, md: splitLongItems(stripBackLink(read(src))) })),
   ...docFiles.map((src, i) => ({ file: `doc${i + 1}.xhtml`, src, md: splitLongItems(stripBackLink(read(src))) })),
-  { file: 'about.xhtml', src: 'README.md', title: '版本说明', md: aboutMd() },
+  { file: 'about.xhtml', src: BOOK_README, title: '版本说明', md: aboutMd() },
 ];
 const pageByPath = new Map(pages.map(p => [p.src, p.file]));
-pageByPath.set('README.md', 'front.xhtml');
+pageByPath.set(BOOK_README, 'front.xhtml');
 
 function aboutMd() {
-  const commitLine = COMMIT ? `- 对应提交：[${COMMIT.slice(0, 7)}](${REPO}/commit/${COMMIT})` : '';
+  const commitLine = COMMIT ? `- 对应提交：[${COMMIT.slice(0, 7)}](${FORK}/commit/${COMMIT})` : '';
   return `# 版本说明
 
 这本电子书由仓库里的 Markdown 正文自动生成，正文一改就重新生成一本。手里这本的版本：
@@ -90,7 +90,7 @@ function rewriteHref(href) {
   const page = pageByPath.get(target);
   if (page) return hash ? `${page}#${hash}` : page;
   const kind = target.endsWith('/') ? 'tree' : 'blob';
-  return `${REPO}/${kind}/main/${target}`;
+  return `${FORK}/${kind}/main/${target}${hash ? `#${hash}` : ''}`;
 }
 
 function toXhtml(body) {

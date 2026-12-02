@@ -1,0 +1,29 @@
+# Added: Acute Glaucoma Attacks and the Scope of the Blue-Light Item · Verification Record (2026-09-21)
+
+Task source: A reader asked whether Section 6, Item 16 (blue-light glasses) was problematic: “What if someone watches screens for more than ten hours straight and stays up all night?”
+
+Existing coverage: Cochrane supports the first half of Section 6, Item 16 (blue-light-filtering lenses do not help), so that part is fine. The second half, “eye soreness and dryness from looking at screens can ease,” was written without a boundary and could sound like “screen use cannot harm your eyes.” A full-book search for “青光眼” and “眼压” returned zero matches. The only eye emergency in Section 13 was Item 5 (sudden loss of vision in one eye, without pain or redness). The missing counterpart was the kind of attack that causes pain, redness, and rainbow halos around lights. This is acute angle-closure glaucoma. It can damage the optic nerve within days, and “darkness, prolonged looking down, and dilated pupils” are associated with staying up late scrolling on a phone.
+
+Placement: One item was added to Section 13 (Item 6, after Item 5; former Items 6–42 shifted to 7–43). The title and plain-language text of Section 6, Item 16 were revised, with an exception added to the note and a reference to the new item.
+
+References changed after renumbering: book/01 Items 26, 31, and 32 (Section 13 references changed 11→12, 18→19, 19→20, and 10→11); book/08 Item 11 (38→39); book/17 Item 8 (10→11); book/19 Item 11 (20→21); four references in docs/家庭应急装备清单.md (25→26, 11→12, 13→14, 14→15); one in docs/遇到陌生人出事该不该停.md (40→41); and eleven within Section 13. The “Guidance” Articles 5 and 9 in the note to Section 13, Item 38 are statutory article numbers and were not changed. The diff of docs/引用对照.md was checked line by line: every changed number still points to the same title, and none was displaced.
+
+## Section 13, Item 6 (acute angle-closure glaucoma)
+
+| Paper | Checked | Figures |
+|---|---|---|
+| Zhou L, Wu S, Wang Y, Bao X, Peng T, Luo W, Ortega-Usobiaga J (2022). Clinical presentation of acute primary angle closure during the COVID-19 epidemic lockdown. Front Med 9:1078237. <https://doi.org/10.3389/fmed.2022.1078237> (full abstract obtained from Europe PMC, PMID 36590933) | Yes | During the 76-day lockdown period in 2020: 54 people, 64 eyes; same period in 2021: 46 people, 51 eyes. Blindness: 21.87% versus 7.84%; time from symptoms to treatment: 241.84±211.95 h versus 121.53±96.12 h (P=0.001); intraocular pressure at presentation: 52.63±12.45 versus 45.16±9.79 mmHg (P=0.001); pupil diameter: 5.47±1.62 versus 4.33±1.27 mm (P=0.001); glaucomatous optic neuropathy: 20/64 (31.25%) versus 7/51 (13.73%) (P=0.03) |
+| Sung MS, Kim HJ, Park SW (2023). Predictors of long-term visual field outcome after an episode of acute primary angle closure. Clin Exp Ophthalmol 51(4):291-299. <https://doi.org/10.1111/ceo.14206> (PMID 36641235) | Yes | 50 people, 50 eyes; all underwent lens-extraction surgery after the attack. At one year, 25 eyes (50%) had visual-field defects. Time from symptom onset to lowering intraocular pressure (p=0.005), intraocular pressure at presentation (p=0.014), and a flat iris configuration (p=0.037) were three predictive factors; combined AUC=0.921 |
+| Wang J, Wang J, Ng TK, Huang C (2025). Asymmetric intraocular pressure changes in dominant and contralateral eyes: the dark room prone provocative test. Semin Ophthalmol 40(4):325-331. <https://doi.org/10.1080/08820538.2024.2443972> (PMID 39844657) | Yes | 43 people with shallow anterior chambers, 86 eyes. After one hour prone in a dark room, intraocular pressure increased significantly in both eyes (p<.01); median increase was 3.60 mmHg in the dominant eye versus 2.70 mmHg in the other eye (p<.05) |
+
+Grade B: all three are observational studies, and the first two are single-center retrospective studies. The Wuhan group also combines differences caused by the lockdown itself. Benefit magnitude “large”: the measure is mortality/health outcomes, and blindness is irreversible. Cost is labeled “money=0, time=medium,” following the convention for other emergencies in Section 13.
+
+Deliberately not included in the text: ① No study shows that “looking at a phone causes glaucoma.” The text only says that a dark environment and prolonged looking down may trigger an attack, and identifies people over age 50, people who are farsighted, and people with shallow anterior chambers as high-risk groups; young people staying up all night do not follow this pathway. ② Central serous chorioretinopathy (associated with sleep deprivation and stress; a Retina 2016 meta-analysis reported OR=1.90 for sleep disorders) was omitted because the abstract prints a 95% CI of 1.28–1.83, whose lower bound exceeds its upper bound, an obvious printing error; the correct interval could not be verified word for word. ③ The prevalence of dry eye among screen workers (BMJ Open 2016; 11.6% using three objective criteria, 95% CI 10.5–12.9) was not added to the benefit field. One sentence remains in the note to Section 6, Item 16: “If dry eye persists, it can become a chronic condition,” still a grade C consensus.
+
+## Changes to Section 6, Item 16 (blue-light glasses)
+
+The evidence grade, sources, and benefit field were not changed at all. Three changes were made: the title gained “，但眼睛胀痛发红要当急症” at the end; the plain-language text was rewritten to stay within 120 characters and remove a claim not found in the benefit field; and the note now includes this exception, its triggers and high-risk groups, a sentence that dry eye may become chronic, and a reference to Section 13, Item 6.
+
+## Statistics
+
+Whole book: 574 → 575 items; grade A 385 unchanged, grade B 139 → 140, grade C 50 unchanged; controversies 51 and TODOs 38 unchanged; original-source links under book/ 1176 → 1179; “very high” value-for-cost 105, “high” 267, and “general” 203.

@@ -2,9 +2,8 @@
 // <split-rules> 那一段（检索网页、离线单文件）。这个脚本拿全书每一条比对两边拆出来的结果，
 // 顺带查拆完能不能逐字拼回原文、加粗的 ** 有没有被拆到两块里。
 // 用法：node tools/check-split.mjs     有问题退出码 1
-import { readdirSync } from 'node:fs';
 import vm from 'node:vm';
-import { read, readBook } from './lib/book.mjs';
+import { chapterFiles, read, readBook } from './lib/book.mjs';
 import { splitGain, splitSrc } from './lib/split-items.mjs';
 
 const html = read('index.html');
@@ -14,7 +13,7 @@ const ctx = {};
 vm.runInNewContext(`${m[0]}\nthis.splitGain = splitGain; this.splitSrc = splitSrc;`, ctx);
 
 const { docFiles } = readBook();
-const files = [...readdirSync(new URL('../book/', import.meta.url)).filter(f => f.endsWith('.md')).map(f => `book/${f}`), ...docFiles];
+const files = [...chapterFiles(), ...docFiles];
 const problems = [];
 let total = 0, split = 0;
 for (const f of files) {

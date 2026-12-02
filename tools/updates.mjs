@@ -13,10 +13,10 @@
 // 起算日之前的条目一律当老条目，不标新增。日期按北京时间。
 // --check 只比对「哪些条目、新增还是改过、改了哪几栏」，不比日期：PR 在 CI 上是临时合并提交，
 // 日期必然和本地生成时差一点。
-import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { ROOT } from './lib/book.mjs';
+import { ROOT, BOOK_DIR, chapterFiles } from './lib/book.mjs';
 
 const CHECK = process.argv.includes('--check');
 const SINCE = '2026-10-01';
@@ -128,14 +128,17 @@ let SEQ = 0;
 const sinceTs = Math.floor(new Date(`${SINCE}T00:00:00+08:00`).getTime() / 1000);
 const base = git(['rev-list', '-1', '--first-parent', `--before=${sinceTs}`, 'HEAD']).toString().trim();
 if (!base) throw new Error(`找不到 ${SINCE} 之前的提交。CI 上 checkout 要加 fetch-depth: 0`);
-const log = git(['log', '--first-parent', '--reverse', '--diff-merges=first-parent', '--name-only',
-  '--format=@%H %ct', `${base}..HEAD`, '--', 'book/']).toString();
+// Track old and new Chinese paths, treating moves as a removal and an addition in the same snapshot.
+const paths = [':(glob)book/[0-9][0-9]-*.md', `:(glob)${BOOK_DIR}/[0-9][0-9]-*.md`];
+const log = git(['log', '--first-parent', '--reverse', '--diff-merges=first-parent', '--name-only', '--no-renames',
+  '--format=@%H %ct', `${base}..HEAD`, '--', ...paths]).toString();
 const commits = [];
 for (const line of log.split('\n')) {
   if (line.startsWith('@')) { const [h, t] = line.slice(1).split(' '); commits.push({ h, date: day(Number(t)), files: [] }); continue; }
-  if (/^book\/.+\.md$/.test(line.trim())) commits.at(-1).files.push(line.trim());
+  if (/^book\/(?:cn\/)?\d\d-[^/]+\.md$/.test(line.trim())) commits.at(-1).files.push(line.trim());
 }
-const baseFiles = git(['ls-tree', '--name-only', base, 'book/']).toString().split('\n').filter(f => f.endsWith('.md'));
+const baseFiles = git(['ls-tree', '-r', '--name-only', base, 'book/']).toString().split('\n')
+  .filter(f => /^book\/(?:cn\/)?\d\d-[^/]+\.md$/.test(f));
 
 // 一次 cat-file --batch 取完所有要的版本，Windows 上逐个起 git 进程太慢
 const reqs = [...baseFiles.map(f => `${base}:${f}`), ...commits.flatMap(c => c.files.map(f => `${c.h}:${f}`))];
@@ -161,7 +164,7 @@ for (const c of commits) {
   track = advance(track, snapshot(), c.date);
 }
 // 工作区里还没提交的改动算今天：sync-stats 在提交前跑，生成的就是提交后的样子
-const disk = readdirSync(join(ROOT, 'book')).filter(f => f.endsWith('.md')).map(f => `book/${f}`);
+const disk = chapterFiles();
 const dirty = disk.some(f => readFileSync(join(ROOT, f), 'utf8').replace(/\r\n/g, '\n') !== files.get(f)?.replace(/\r\n/g, '\n'))
   || [...files.keys()].some(f => files.get(f) && !disk.includes(f));
 if (dirty) {

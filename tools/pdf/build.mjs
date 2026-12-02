@@ -6,7 +6,7 @@
 import { writeFileSync, mkdirSync, statSync } from 'node:fs';
 import { resolve, dirname, posix, basename } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { ROOT, REPO, SITE, TITLE, read, readBook, gitCommit, buildStamp, stripBackLink } from '../lib/book.mjs';
+import { ROOT, REPO, FORK, SITE, TITLE, BOOK_README, read, readBook, gitCommit, buildStamp, stripBackLink } from '../lib/book.mjs';
 import { splitLongItems } from '../lib/split-items.mjs';
 
 const OUT = resolve(ROOT, process.argv[2] ?? 'dist/HowToLiveBetter.pdf');
@@ -24,10 +24,10 @@ bookFiles.forEach(f => anchorOf.set(f, 'sec-' + (basename(f).match(/^\d+/)?.[0] 
 docFiles.forEach((f, i) => anchorOf.set(f, `doc-${i + 1}`));
 
 const pages = [
-  { src: 'README.md', md: `# 前言\n\n${description}\n\n${frontMd}`, anchor: 'front' },
-  { src: 'README.md', md: contentsMd.replace(/^## 目录/, '# 各节简介'), anchor: 'contents' },
+  { src: BOOK_README, md: `# 前言\n\n${description}\n\n${frontMd}`, anchor: 'front' },
+  { src: BOOK_README, md: contentsMd.replace(/^## 目录/, '# 各节简介'), anchor: 'contents' },
   ...[...bookFiles, ...docFiles].map(src => ({ src, md: splitLongItems(stripBackLink(read(src))), anchor: anchorOf.get(src) })),
-  { src: 'README.md', md: aboutMd(), anchor: 'about' },
+  { src: BOOK_README, md: aboutMd(), anchor: 'about' },
 ];
 
 function aboutMd() {
@@ -50,13 +50,13 @@ function rewriteLinks(md, src) {
   return md.replace(/\]\(([^)\s]+)(\s+"[^"]*")?\)/g, (all, href, title) => {
     if (/^(https?:|mailto:)/.test(href)) return all;
     // README 里指向自身小节的锚点（#目录 这种）在书里不一定有，指回 GitHub 上的 README
-    if (href.startsWith('#')) return `](${REPO}/blob/main/README.md${href}${title ?? ''})`;
-    const [path] = href.split('#');
+    if (href.startsWith('#')) return `](${FORK}/blob/main/${src}${href}${title ?? ''})`;
+    const [path, hash] = href.split('#');
     const target = posix.normalize(posix.join(posix.dirname(src), path));
-    const anchor = anchorOf.get(target);
+    const anchor = target === BOOK_README ? 'front' : anchorOf.get(target);
     if (anchor) return `](#${anchor}${title ?? ''})`;
     const kind = target.endsWith('/') ? 'tree' : 'blob';
-    return `](${REPO}/${kind}/main/${target}${title ?? ''})`;
+    return `](${FORK}/${kind}/main/${target}${hash ? `#${hash}` : ''}${title ?? ''})`;
   });
 }
 

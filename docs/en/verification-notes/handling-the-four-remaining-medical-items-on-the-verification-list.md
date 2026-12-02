@@ -1,0 +1,48 @@
+# Handling the four remaining medical items on the verification list
+
+2026-10-15. This follows the first round of work on `Full-book review: items to verify—2026-10-14`. Four items remained, concerning `book/02`, `book/13`, `book/16`, and `book/24`.
+
+## 1. Section 2, item 39 (night shifts): the note says, “Wear sunglasses on the way home … all three steps are essential; skip the last one and the effort is wasted”
+
+- Where checked: Europe PMC records and abstracts.
+  - Eastman CI et al. (1994) Sleep 17(6):535-543, PMID 7809567, <https://doi.org/10.1093/sleep/17.6.535>
+  - Crowley SJ et al. (2003) J Biol Rhythms 18(6):513-523, PMID 14667152, <https://doi.org/10.1177/0748730403258422>
+  - Smith MR, Fogg LF, Eastman CI (2009) J Biol Rhythms 24(2):161-172, PMID 19346453 (background only; not added to the entry)
+- Original text:
+  - Eastman 1994 (50 participants; 2×2 design: bright/dim light × goggles/no goggles): “Both bright light and goggles were significant factors for producing circadian rhythm phase shifts. The combination of bright light plus goggles was the most effective, whereas the combination of dim light and no goggles was the least effective.” “However, when subjects did not have goggles only phase advances occurred. Goggles were necessary for producing phase delays. The most likely explanation is that daylight during the travel-home window after a night shift inhibits phase-delay shifts, and goggles can prevent this inhibition.”
+  - Crowley 2003 (67 participants; everyone wore sunglasses, with a comparison of regular versus darker sunglasses): “With bright light during the night shift, almost all of the earlier participants achieved complete re-entrainment, and the phase delay shift was so large that darker sunglasses and melatonin could not increase its magnitude. With only room light during the night shift, darker sunglasses helped earlier participants phase-delay more than normal sunglasses” “The authors recommend the combination of intermittent bright light during the night shift, sunglasses (as dark as possible) during the commute home, and a regular, early daytime dark/sleep period”
+- Resolution: Corrected the entry to match the papers. “All three steps are essential; skip the last one and the effort is wasted” overstated the evidence. In Eastman 1994, bright light and goggles each had a significant effect, and using both worked best. In Crowley 2003, darker sunglasses added no benefit when bright light was used. The wording now says, “The researchers recommend doing all three together,” and includes the separate results from both experiments: without sunglasses, the body clock shifted only in the phase-advance direction; with bright light, darker sunglasses did not shift it further. Both papers were added to the source list with their original quotations.
+- Remaining work: `docs/生物钟和夜班.md` also says “all three steps are essential” and “missing one means the effort is wasted.” That file was outside this change. The main task should update it using the two papers above.
+
+## 2. Section 16, item 9: the title “If diagnosed with gout, take urate-lowering medication long-term” is broader than the evidence
+
+- Where checked: the full text of the ACR 2020 gout guideline, PMC version <https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/> (Europe PMC’s fullTextXML endpoint returned 500, so the PMC webpage was used).
+- Original text (recommendation table): “For patients with 1 or more subcutaneous tophi, we strongly recommend initiating ULT over no ULT.” “For patients with radiographic damage (any modality) attributable to gout, we strongly recommend initiating ULT over no ULT.” “For patients with frequent gout flares (≥2/year), we strongly recommend initiating ULT over no ULT.” “For patients who have previously experienced >1 flare but have infrequent flares (<2/year), we conditionally recommend initiating ULT over no ULT.” “For patients experiencing their first flare, we conditionally recommend against initiating ULT over no ULT, with the following exceptions.” “For patients experiencing their first flare and CKD stage ≥3, SU >9 mg/dl, or urolithiasis, we conditionally recommend initiating ULT.” The body says: “conditional recommendations (which would warrant provider-patient shared medical decision-making discussion)”.
+- Resolution:
+  - Title: Added qualifiers only: “After a gout diagnosis, take urate-lowering medication long-term **if you have tophi, imaging shows bone damage, or you have at least 2 flares a year**.”
+  - Benefit section: Added the three conditional recommendations after the strong recommendations: consider treatment after more than one previous flare if flares occur less than twice a year; generally do not start after a first flare, except in the three listed situations.
+  - Plain-language summary: Rewrote its first sentence to describe the group for whom treatment is strongly recommended, and added, “If you have few flares, discuss with your doctor whether to take it.” To stay within 120 characters, removed “Limiting or avoiding alcohol lowers it by only 1.6 mg/dL” from this summary; the figure remains in the benefits section. “Diet alone has limited effect” was combined with the previous sentence.
+  - Added three original guideline quotations to the source list.
+- Remaining work: A note under Section 6, item 19 says people who have already had an attack “should take medication.” Under the ACR guideline, after only one attack the recommendation is conditionally against treatment. That phrase is also too broad and was outside this task; the main task should review it.
+
+## 3. Section 13, item 38: the Chongqing CDC page had only been retrieved with WebFetch
+
+- Where checked: Dumped the DOM with headless Chrome, without a proxy: <https://www.cqcdc.org/index.php?a=shows&catid=2270&id=3045>. Title: “Chongqing Releases Standardized 24-hour Clinics for HIV Post-exposure Prophylaxis; Multiple Hospitals Now Provide Round-the-clock Services.” Source: Chongqing CDC. Published 2024-07-18.
+- Original text: “Chongqing now has 29 clinics in 26 districts and counties providing pre-exposure and post-exposure HIV prevention medication services. The main urban area has 11 clinics in 8 districts, while areas outside the main urban area have 18 clinics in 18 districts and counties. Fourteen clinics now provide round-the-clock service.” The page also says PEP must be started “within 72 hours” and “taken every day for 28 consecutive days.”
+- Resolution: The entry was accurate. Its benefit section says “29 clinics in 26 districts and counties, including 14 that provide 24-hour service” and “published in 2024.” The two quotations in the source list match the page word for word, apart from spaces around numbers in the original quotation, which are a formatting difference. The book text was not changed.
+
+## 4. Section 24, item 9: the title “Doing the assessment too early may produce a higher or lower rating” was an inference
+
+- Where checked: PDF from the Ministry of Justice government information disclosure page: <https://www.moj.gov.cn/pub/sfbgw/zwxxgk/fdzdgknr/fdzdgknrtzwj/201908/P020210316701681025917.pdf>. `curl` was blocked by a 302 challenge page. PowerShell `Invoke-WebRequest` downloaded the 616,288-byte PDF, and `pdftotext` extracted the Chinese text word for word.
+- Original text:
+  - 4.1, Assessment principles: “The assessment should be based on the consequences or outcome of treatment for the injury. It should objectively assess the extent of organ or tissue loss and/or functional impairment, scientifically analyze the causal relationship between the injury and the disability, and make the assessment truthfully.” “If an injured person meets disability-grade criteria in two or more areas, the assessment opinion should state each area’s disability grade separately.”
+  - 4.2, Timing of assessment: “The assessment should be conducted after treatment for the primary injury and any clearly related complications has ended, or after the clinical treatment outcome has stabilized.”
+  - 4.3, Handling the relationship between injury and illness: “When an injury coexists with a pre-existing injury or illness, the causal relationship between the injury and the disability outcome should be analyzed.”
+  - Sections 4.4, 4.5, items 2), 4), and 11) of 5.10.6, and 6.2 match the quotations already in the item’s benefits section word for word.
+  - The document contains no rule saying that an assessment done too early may result in a higher or lower grade.
+- Resolution:
+  - Title: Added wording only: “Wait until treatment has ended **or the clinical outcome has stabilized** before getting a disability assessment, …” This matches section 4.2. The claim that an early assessment may produce a higher or lower grade remains an inference; removing it would require deleting words, so it was reported separately.
+  - Benefit section: Added the original text from 4.1 at the beginning, supporting the plain-language explanation that the grade is based on the functional impairment remaining after treatment. Added sections 4.1 and 4.3 to the source citation.
+  - Plain-language summary: Removed “the plate has not been removed” and “the assessment describes the condition at that moment, not the lasting disability,” because the standard does not say these things. Replaced them with: “Getting assessed before the bone has healed does not meet this requirement.”
+  - Reworded the existing note about the inference to explain that it is an inference drawn from section 4.1.
+- Remaining work (not changed here): The cost field says “usually three to six months after the injury.” The standard does not specify this timeframe.

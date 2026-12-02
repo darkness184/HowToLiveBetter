@@ -1,15 +1,25 @@
 // README 的结构解析和文件清单：EPUB（tools/epub）和 PDF（tools/pdf）两套构建共用。
 // 只认 README 里的结构，不维护文件名单——新增一节或一篇长文，两套构建都自动跟上。
-import { readFileSync } from 'node:fs';
-import { resolve, dirname } from 'node:path';
+import { readFileSync, readdirSync } from 'node:fs';
+import { resolve, dirname, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const REPO = 'https://github.com/eternity4719/HowToLiveBetter';
+export const FORK = 'https://github.com/darkness184/HowToLiveBetter';
 export const SITE = 'https://eternity4719.github.io/HowToLiveBetter/';
 export const TITLE = '高性价比人生指南';
 export const RELEASE = `${REPO}/releases/download/epub-latest`;
+export const BOOK_DIR = 'book/cn';
+export const DOCS_DIR = 'docs/cn';
+export const BOOK_README = `${DOCS_DIR}/README.md`;
+export const CITATION_TABLE = `${DOCS_DIR}/cross-references.md`;
+const SUPPORT_DOCS = new Set(['README.md', 'agent-guide.md', 'contributing.md', 'cross-references.md']);
+export const chapterFiles = () => readdirSync(resolve(ROOT, BOOK_DIR))
+  .filter(f => /^\d{2}-.+\.md$/.test(f)).sort().map(f => `${BOOK_DIR}/${f}`);
+export const guideFiles = () => readdirSync(resolve(ROOT, DOCS_DIR))
+  .filter(f => f.endsWith('.md') && !SUPPORT_DOCS.has(f)).sort().map(f => `${DOCS_DIR}/${f}`);
 
 // 一律按 LF 交给各套构建：Windows 上 core.autocrlf=true 检出的是 CRLF，离线版脚本
 // 拿 '\n' 写的 needle 去 index.html 里找锚点就一个都找不着，本地构建直接报「找不到
@@ -37,7 +47,7 @@ export function stripBackLink(md) {
 
 // README 里从某个标题到下一个标题之间的一段
 export function readBook() {
-  const readme = read('README.md');
+  const readme = read(BOOK_README);
   const lines = readme.split('\n');
   const between = (from, to) => {
     const a = lines.findIndex(l => l.startsWith(from));
@@ -50,9 +60,12 @@ export function readBook() {
   const frontMd = between('## 这本书想回答的问题', '## 目录');
   const contentsMd = between('## 目录', '## 正文')
     .split('\n\n').filter(p => !p.includes('index.html')).join('\n\n');
-  const bookFiles = unique([...contentsMd.matchAll(/\]\((book\/[^)#]+\.md)\)/g)].map(m => m[1]));
-  const docFiles = unique([...readme.matchAll(/\]\((docs\/[^)#/]+\.md)\)/g)].map(m => m[1]));
-  if (bookFiles.length === 0) throw new Error('README 目录里没找到 book/ 文件');
+  const linkedFiles = md => unique([...md.matchAll(/\]\(([^)#\s]+\.md)(?:#[^)]*)?\)/g)]
+    .map(m => posix.normalize(posix.join(DOCS_DIR, m[1]))));
+  const bookFiles = linkedFiles(contentsMd).filter(f => f.startsWith(`${BOOK_DIR}/`));
+  const guides = new Set(guideFiles());
+  const docFiles = linkedFiles(readme).filter(f => guides.has(f));
+  if (bookFiles.length === 0) throw new Error(`No chapters found in ${BOOK_README}`);
   return { readme, description, frontMd, contentsMd, bookFiles, docFiles };
 }
 

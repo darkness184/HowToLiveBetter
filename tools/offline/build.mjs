@@ -4,19 +4,14 @@
 // 站内相对链接改成线上地址，侧栏图片转成 data URI，其余一个字不动。
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
-import { ROOT, REPO, SITE, read, gitCommit, buildStamp } from '../lib/book.mjs';
+import { ROOT, FORK, SITE, BOOK_README, BOOK_DIR, read, readBook, gitCommit, buildStamp } from '../lib/book.mjs';
 
 const OUT = resolve(ROOT, process.argv[2] ?? 'dist/HowToLiveBetter.html');
 const STAMP = buildStamp();
 const COMMIT = gitCommit();
 
 // ---------- 正文 ----------
-const readme = read('README.md');
-const files = [...new Set([...readme.matchAll(/\]\((book\/[^)]+\.md)\)/g)].map(m => m[1]))].sort();
-if (!files.length) throw new Error('README 目录里没找到 book/ 文件，离线版会是空的');
-// 长文（docs/*.md）也要带上：检索页的长文弹窗就地渲染它们，离线副本里没有就只剩
-// 一个点不开的 GitHub 链接。清单从 README 里扒，和 EPUB、PDF 两套构建用的是同一处。
-const docs = [...new Set([...readme.matchAll(/\]\((docs\/[^)#/]+\.md)\)/g)].map(m => m[1]))].sort();
+const { readme, bookFiles: files, docFiles: docs } = readBook();
 const corpus = {
   readme,
   parts: Object.fromEntries(files.map(f => [f, read(f)])),
@@ -42,13 +37,13 @@ html = html.slice(0, html.indexOf(GA_START)) + html.slice(html.indexOf(GA_END) +
 if (/googletagmanager|google-analytics/.test(html)) throw new Error('剥掉标记之间的内容后仍有统计域名残留，离线版会往外发请求');
 
 // 相对链接在本地打开时是死的，改成线上地址
-must('href="README.md"', ' README.md 链接');
-must('href="book/"', ' book/ 链接');
+must(`href="${BOOK_README}"`, ' README.md 链接');
+must(`href="${BOOK_DIR}/"`, ' book/ 链接');
 must('href="selfcheck.html"', ' 自查页链接');
 html = html
-  .replaceAll('href="README.md"', `href="${REPO}/blob/main/README.md"`)
+  .replaceAll(`href="${BOOK_README}"`, `href="${FORK}/blob/main/${BOOK_README}"`)
   .replaceAll('href="selfcheck.html"', `href="${SITE}selfcheck.html"`)
-  .replaceAll('href="book/"', `href="${REPO}/tree/main/book"`)
+  .replaceAll(`href="${BOOK_DIR}/"`, `href="${FORK}/tree/main/${BOOK_DIR}"`)
   .replaceAll('<a class="title" href="./"', `<a class="title" href="${SITE}"`);
 
 // 侧栏广告图和赞赏码转 data URI，否则离线打开是个裂图

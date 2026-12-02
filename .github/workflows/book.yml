@@ -15,8 +15,8 @@ on:
       - selfcheck.html
       - og.png
       - ads/**
-      - book/**
-      - docs/*.md
+      - book/cn/*.md
+      - docs/cn/*.md
       - tools/**
       - .github/workflows/book.yml
   pull_request:
@@ -26,8 +26,8 @@ on:
       - selfcheck.html
       - og.png
       - ads/**
-      - book/**
-      - docs/*.md
+      - book/cn/*.md
+      - docs/cn/*.md
       - tools/**
       - .github/workflows/book.yml
   workflow_dispatch:

@@ -1,16 +1,13 @@
 // 用真实题目和正文检查年龄门槛、旧答案迁移及结果里的适用条件。
 // node tools/check-selfcheck.mjs（零依赖，不写文件）
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
+import { chapterFiles, read, BOOK_README } from './lib/book.mjs';
 
-const root = new URL('../', import.meta.url);
-const read = file => readFileSync(new URL(file, root), 'utf8');
 const html = read('selfcheck.html');
 const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)?.[1];
 assert.ok(script, '找不到自查页脚本');
-const parts = Object.fromEntries(readdirSync(new URL('book/', root))
-  .filter(f => f.endsWith('.md')).map(f => [`book/${f}`, read(`book/${f}`)]));
+const parts = Object.fromEntries(chapterFiles().map(f => [f, read(f)]));
 const elements = new Map();
 const element = id => {
   if (!elements.has(id)) elements.set(id, {
@@ -24,7 +21,7 @@ const element = id => {
 const warnings = [];
 const oldAnswers = {'p:age':'30', 'p:sex':'f', 'p:kid':'n', '2:低钠盐':'n', '1:乙肝两对半':'y'};
 const context = vm.createContext({
-  window:{__CORPUS__:{readme:read('README.md'), parts}},
+  window:{__CORPUS__:{readme:read(BOOK_README), parts}},
   document:{getElementById:element},
   localStorage:{getItem:() => JSON.stringify(oldAnswers), setItem:() => {}},
   location:{protocol:'http:'}, scrollTo:() => {},

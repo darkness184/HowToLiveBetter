@@ -1,0 +1,26 @@
+# Section 5, Item 51 “financial products privately sold by bank employees” and an addition on cash withdrawals in Item 27 · Verification record (2026-10-19)
+
+Task source: a reader worried that “money deposited in a bank is not safe,” citing two situations: a bank employee persuades someone to invest their deposit, the money cannot be recovered, and the bank says the employee acted personally; and a sick person withdrawing 300,000 yuan in cash is asked what it is for. The book already covered deposit insurance (Item 27), distinguishing deposits from insurance at the counter (Item 42), avoiding high-yield offers (Item 6), and having two people confirm large expenses for older people (Section 17, Item 3), but did not cover unauthorized product sales (“fly-by-night sales”) or cash-withdrawal rules. After applying the “four questions” assessment: unauthorized sales were added as a new item at the end of the section (the action is “check for the product through the bank's own channels before buying”; this is not the same as checking the insurance cover in Item 42, and combining them would make Item 42 too long); cash withdrawals were added only to the note for Item 27, not as a separate item, because the action is common sense and the benefit is small.
+
+Tool note: WebSearch was available this round and used to locate URLs; all official originals were retrieved with curl and checked word for word.
+
+## Unauthorized product sales
+
+| URL | Result | Quoted original text |
+|---|---|---|
+| <https://www.gov.cn/zhengce/zhengceku/202503/content_7015054.htm> | Opened; full text of Financial Regulatory General Administration Order [2025] No. 6 | Article 32: “商业银行仅限于在本行营业网点、官方网站及互联网应用程序（APP）等本行自主运营且不依赖于其他机构的渠道设专区销售代销产品”; Article 33 requires the first page of promotional materials to state “本产品由××机构（合作机构）发行与管理，××银行作为代销机构不承担产品的投资和兑付责任”; Article 34: “商业银行应当在本行渠道提供代销产品信息查询服务……明示代销产品的代销属性、产品类型、发行机构……不得将代销产品与存款及自身发行的产品混淆销售”; Article 39 requires clear authorization for sales staff and the products they may sell, with notices at branches; Article 41 requires “实施录音录像” at branches; Article 43(1): “假借所属机构名义私自推介、销售未经审批的产品”; Article 54: “本办法自2025年10月1日起施行” |
+| <https://bj3zy.bjcourt.gov.cn/article/detail/2022/05/id/6713358.shtml> | Opened; Beijing No. 3 Intermediate People's Court, 2022-05-08 | Definition of unauthorized product sales: “个别相关金融机构工作人员凭借工作便利，私自销售非所在公司发行的或非公司授权和达成委托销售关系的第三方理财产品”; facts: in January 2013, a wealth manager said “是他们行的爆款产品” and “该银行是托管银行”; the client signed an “入伙协议” and “向基金公司账户转入了120万元”; “基金公司实际控制人已锒铛入狱”; the first-instance court “酌情认定焦某及银行就投资损失各承担50%的责任”, noting that Jiao “片面追求高息……亦存在一定过错”; the appeal court found that “在工作时间、工作地点，利用职务之便……系职务行为” and “驳回上诉，维持原判”; the page links to the original text of Article 1191 of the Civil Code |
+| <https://www.court.gov.cn/zixun/xiangqing/513941.html> | Opened; jointly released by the Supreme People's Court, People's Bank of China, Financial Regulatory General Administration, and China Securities Regulatory Commission on 2026-10-12 | Case 3: branch manager Chen sold a private fund; Yang “购入此款私募基金份额100万元”; “2023年8月，杨某某提起诉讼”; “一审法院判决驳回杨某某的诉讼请求”; on appeal, “杨某某作为具备一定理财经验的投资者……自身亦存在一定过错”; the decision was changed to require a securities branch to compensate Yang “576716.97元”; the case summary says “金融机构及其从业人员不得假借金融机构信誉私售非授权产品”; case number “（2024）皖05民终1088号”. The page does not state the date of the appellate judgment; the item gives only the year in the case number. |
+
+Not included: the 2026 Tianjin Bank unauthorized-sales case in the Shanghai Financial Court (first instance ordered the bank to pay 10%; appeal reversed and ordered no compensation) was available only through media reports of a judgment-database document. Supreme People's Court Case 3 already demonstrates that first- and second-instance outcomes can differ, so this was not separately included under the first-hand media rule. Whether a criminal report and civil lawsuit can proceed simultaneously when an employee's private sales may be criminal concerns criminal-first/civil-later procedure; no wording could be checked directly, so it was omitted.
+
+Benefit magnitude: money scale; both case amounts are in the millions of yuan, so the threshold gives “large.” Evidence Grade B, for the same reason as Item 42: the rules are clear, but no overall figures show how much people lose through unauthorized sales.
+
+## Cash withdrawals
+
+| URL | Result | Quoted original text |
+|---|---|---|
+| <https://www.pbc.gov.cn/tiaofasi/144941/144957/5916164/index.html> | Opened; full text of People's Bank of China Order [2025] No. 11, Legal Affairs Department | Article 7(3): “对于洗钱、恐怖融资风险较高的情形，了解客户的资金来源和用途”; Article 28: “不得违法冻结客户资金，不得采取与洗钱风险状况明显不相匹配的措施，保障与客户依法享有的医疗、社会保障、公用事业服务等相关的基本的、必需的金融服务”; Article 52: “本办法自2026年1月1日起施行”; People's Bank of China Orders [2007] No. 2 and [2022] No. 1 “同时废止” |
+| <https://jrj.sh.gov.cn/ZXYW178/20251201/1da352ee5150414b8db1ce248f4e37c6.html> | Opened; Shanghai Municipal Financial Regulatory Bureau, 2025-12-01 (source: Chinese Government website) | “文件删除了‘个人存取现金超5万元需登记资金来源’，与此前的征求意见稿保持了一致”; “银行不再‘一刀切’地询问所有人，而是根据具体风险状况来决定要不要多问几句” |
+
+No national, uniform original text was found on banks asking customers about the purpose of withdrawals or discouraging them from withdrawing cash as an anti-fraud measure, so the item does not mention it.

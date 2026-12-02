@@ -17,11 +17,7 @@
 // ④ 抽象腔：要读者自己翻译一遍的比喻和套话，名单见 VAGUE。只收确实出过问题的词，
 //    宁可漏也别误报，误报多了大家就不看了。
 // 切行用 /\r?\n/，理由见 check-refs.mjs 文件头。
-import { readFileSync, readdirSync } from 'node:fs';
-import { resolve, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+import { chapterFiles, read } from './lib/book.mjs';
 const STAT = process.argv.includes('--stat');
 const NUMBERS = process.argv.includes('--numbers');
 const MAX = 120;
@@ -50,10 +46,10 @@ const bad = [];
 const count = { 长度: 0, 行话: 0, 新数字: 0, 抽象腔: 0 };
 let total = 0;
 
-const files = readdirSync(resolve(ROOT, 'book')).filter(f => /^\d\d-.*\.md$/.test(f)).sort();
+const files = chapterFiles();
 for (const f of files) {
   const sec = Number(f.slice(0, 2));
-  const lines = readFileSync(resolve(ROOT, 'book', f), 'utf8').split(/\r?\n/);
+  const lines = read(f).split('\n');
   let no = 0, title = '', fields = {};
   const flush = () => {
     const plain = fields['说人话'];

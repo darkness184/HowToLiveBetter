@@ -205,7 +205,7 @@ Phần trăm trong mục Lợi ích và Nói dễ hiểu thường là mức gi�
 
 ## Mức đáng tiền
 
-Cấp bằng chứng trả lời câu “Con số này có đáng tin không?”, chứ không trả lời “Việc này có đáng làm không?”. Vì vậy, mỗi mục còn có quy mô lợi ích và tiêu chí đo (“đổi lại được gì”). Trang tra cứu kết hợp hai điều này với ba loại chi phí để đưa ra mức đáng tiền:
+Cấp độ bằng chứng trả lời câu “Con số này có đáng tin không?”, chứ không trả lời “Việc này có đáng làm không?”. Vì vậy, mỗi mục còn có quy mô lợi ích và tiêu chí đo (“đổi lại được gì”). Trang tra cứu kết hợp hai điều này với ba loại chi phí để đưa ra mức đáng tiền:
 
 | Khía cạnh | Giá trị | Cách xác định |
 | --- | --- | --- |

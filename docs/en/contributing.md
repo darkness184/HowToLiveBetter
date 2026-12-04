@@ -43,7 +43,7 @@ The following rules apply to all work in this repository and must be followed.
 Use this format for every entry:
 - **Recommendation** (one sentence, starting with a verb)
 - Cost:
-- Plain language:
+- In plain language:
 - Benefit:
 - Evidence grade: A / B / C
 - Sources:

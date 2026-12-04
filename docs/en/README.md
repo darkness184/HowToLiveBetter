@@ -137,7 +137,7 @@ Each recommendation looks like this:
 ```markdown
 ### 5. Replace the household salt with reduced-sodium salt (potassium salt)
 - Cost: A bag costs a few yuan more than regular salt. Switch when buying it; it takes no extra time. The taste is almost unchanged.
-- Plain language: For people who have had a stroke or are over 60 and have high blood pressure, switching household salt to reduced-sodium salt was associated with about a 12% lower chance of dying and a 14% lower chance of stroke over five years.
+- In plain language: For people who have had a stroke or are over 60 and have high blood pressure, switching household salt to reduced-sodium salt was associated with about a 12% lower chance of dying and a 14% lower chance of stroke over five years.
 - Benefit: A randomized trial in rural China followed 20,995 people for 4.74 years. Participants had previously had a stroke or were people aged 60 or older with high blood pressure. Compared with regular salt, reduced-sodium salt lowered the risk of death by about 12% (RR 0.88), stroke by about 14% (RR 0.86), and major cardiovascular events by about 13% (RR 0.87).
 - Evidence rating: A
 - Sources: Neal B et al. (2021). Effect of Salt Substitution on Cardiovascular Events and Death. NEJM. https://doi.org/10.1056/NEJMoa2105675

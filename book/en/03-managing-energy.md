@@ -33,7 +33,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: The least regular fifth of people had body clocks about 2.5 hours later than the most regular fifth. It is like living with jet lag all the time. Students with more regular schedules also had better grades.
 - Benefit: Sixty-one university students kept records for 30 days. The least regular fifth had body clocks (circadian rhythms) about 2.5 hours later than the most regular fifth. Specifically, melatonin started being released at 00:08 versus 21:32. Their sleepiest period was also about 1.8 hours later. More regular schedules were associated with better academic performance (correlation coefficient r = 0.37).
 - Evidence grade: B
-- Source: Phillips et al. (2017). Irregular sleep/wake patterns are associated with poorer academic performance and delayed circadian and sleep/wake timing. Scientific Reports. <https://doi.org/10.1038/s41598-017-03171-4>
+- Sources: Phillips et al. (2017). Irregular sleep/wake patterns are associated with poorer academic performance and delayed circadian and sleep/wake timing. Scientific Reports. <https://doi.org/10.1038/s41598-017-03171-4>
 - Notes: This was a single study with a small number of participants and no comparison groups. The researchers used a model to estimate that differences in body clocks mainly came from how much light people saw each day. They suggested trying light exposure to adjust the clock, but did not test it in an experiment. So, getting outside in daylight in addition to keeping a fixed wake-up time is an idea based on their estimate. For how to recover after staying up late occasionally, see Section 2, Item 38 (Get extra sleep the night after staying up late): go to bed earlier that night, not sleep until noon the next day.
 
 ### 3. Get 7 to 8 hours of sleep each night; don't assume 6 hours is enough
@@ -60,7 +60,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: The same group of people was compared across two weeks. During the week when they were limited to checking email just 3 times a day, their everyday stress was noticeably lower, and they sent and received the same number of emails. Without a limit, they checked an average of 15.5 times a day.
 - Benefit: One hundred and twenty-four adults were compared with themselves before and after over two weeks. During the week when they were limited to checking email 3 times a day, everyday stress was noticeably lower than during the week without a limit (effect size Cohen's d = 0.37). The number of emails received and answered did not differ between the two weeks. At the start, without a limit, people checked email an average of 15.5 times a day.
 - Evidence grade: B
-- Source: Kushlev & Dunn (2015). Checking email less frequently reduces stress. Computers in Human Behavior. <https://doi.org/10.1016/j.chb.2014.11.005>
+- Sources: Kushlev & Dunn (2015). Checking email less frequently reduces stress. Computers in Human Behavior. <https://doi.org/10.1016/j.chb.2014.11.005>
 - Notes: There is only one study. The effect was moderate to small, and it measured stress, not work completed. Instant messaging has not been studied directly; applying this advice to it is an extrapolation.
 
 ### 6. Block even brief interruptions during work that requires sustained thought
@@ -87,7 +87,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: Reading from a glowing screen before bed delayed falling asleep by about 10 minutes compared with reading a paper book. It lowered melatonin by 55%. The next day, the body clock shifted back by more than 1.5 hours. People felt sleepier in the morning and took longer to become fully alert.
 - Benefit: In a laboratory crossover study, the same people followed two conditions. They read an e-book on an iPad at maximum brightness for about four hours each evening for five nights, or read a paper book in the same dim room. Falling asleep took about 10 minutes longer after the glowing screen (25.7 minutes versus 15.8). Evening melatonin was suppressed by 55%. The next day, the body clock shifted back by more than 1.5 hours; melatonin began rising at 22:31 rather than 21:01. Participants felt sleepier the next morning and took longer to become fully alert.
 - Evidence grade: B
-- Source: Chang, Aeschbach, Duffy & Czeisler (2015). Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS. <https://doi.org/10.1073/pnas.1418490112>
+- Sources: Chang, Aeschbach, Duffy & Czeisler (2015). Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS. <https://doi.org/10.1073/pnas.1418490112>
 - Notes: The study was small and conducted under controlled laboratory conditions. Everyday phone brightness and use may have a smaller effect. The study did not test night mode or e-ink screens. An e-reader without a lit screen reflects room light like a paper book; that is an inference from this study. A lit e-reader emits light, but there are no data here on its effect.
 
 ### 9. Go to bed on time; do not stay up for games, short videos, or pornography
@@ -105,7 +105,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: When well rested, people quickly learn to avoid high-risk choices. After two nights without sleep, they repeatedly choose high-risk options, especially as they get older. The effect of losing just a few hours of sleep has not been directly measured, but it is safer to wait until morning before making an important decision.
 - Benefit: Thirty-four healthy adults completed the Iowa Gambling Task, a test of risk decisions, after staying awake for 49.5 hours. When rested, they quickly learned to avoid high-risk choices. After sleep deprivation, they chose high-risk options more often. Older participants were affected more. This was a single experiment.
 - Evidence grade: B
-- Source: Killgore, Balkin & Wesensten (2006). Impaired decision making following 49 h of sleep deprivation. Journal of Sleep Research. <https://doi.org/10.1111/j.1365-2869.2006.00487.x>
+- Sources: Killgore, Balkin & Wesensten (2006). Impaired decision making following 49 h of sleep deprivation. Journal of Sleep Research. <https://doi.org/10.1111/j.1365-2869.2006.00487.x>
 - Notes: The study tested the extreme case of staying awake for two nights. It did not directly test what happens when an ordinary person stays up until 2 a.m. The advice not to send messages is the author’s experience (grade C); the message can wait until the next day.
 
 ### 11. Take a 10-minute nap when sleepy in the afternoon; do not sleep for half an hour
@@ -114,7 +114,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: If you did not get enough sleep the night before, a 10-minute nap can make you feel more alert right away, and some of the effect lasts for two and a half hours. A 5-minute nap does little. The benefit of a 20-minute nap does not appear until 35 minutes later. After a 30-minute nap, you may feel groggy at first, and your performance can be worse than if you had not napped.
 - Benefit: After insufficient sleep the night before, a 10-minute nap can immediately improve sleepiness, fatigue, energy, and mental performance, with some benefits lasting for more than 155 minutes. A 5-minute nap offers almost no benefit. The benefits of a 20-minute nap do not appear until 35 minutes later. A 30-minute nap first causes sleep inertia: performance is worse just after waking, then improves.
 - Evidence grade: B
-- Source: Brooks & Lack (2006). A brief afternoon nap following nocturnal sleep restriction: Which nap duration is most recuperative? Sleep. <https://doi.org/10.1093/sleep/29.6.831>
+- Sources: Brooks & Lack (2006). A brief afternoon nap following nocturnal sleep restriction: Which nap duration is most recuperative? Sleep. <https://doi.org/10.1093/sleep/29.6.831>
 - Notes: This is based on one laboratory study, with healthy young adults. You do not need to force yourself to sleep. There is no research showing whether lying down with your eyes closed for 10 minutes helps. Napping for more than an hour is associated with higher mortality and coronary heart disease risk; see Section 2, Item 37 (keep naps under half an hour).
 
 ### 12. In an open-plan office, use earplugs or find a quiet room for work that requires remembering things
@@ -123,7 +123,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: When background noise rises from 39 to 51 decibels, people remember fewer words, feel more tired, and are less willing to work. During a break, watching a nature video with sound restores energy better than continuing to listen to office noise.
 - Benefit: Students worked in a simulated open-plan office. When background noise rose from 39 to 51 decibels (dB, LAeq), they remembered fewer words, rated themselves as more tired, and were less willing to work. During breaks, watching a nature video with sound restored their energy ratings better than listening only to river sounds or office noise.
 - Evidence grade: B
-- Source: Jahncke, Hygge, Halin, Green & Dimberg (2011). Open-plan office noise: Cognitive performance and restoration. Journal of Environmental Psychology. <https://doi.org/10.1016/j.jenvp.2011.07.002>
+- Sources: Jahncke, Hygge, Halin, Green & Dimberg (2011). Open-plan office noise: Cognitive performance and restoration. Journal of Environmental Psychology. <https://doi.org/10.1016/j.jenvp.2011.07.002>
 - Notes: This is based on one laboratory study. Clearly audible conversations were the most disruptive kind of noise. White-noise headphones may help with this, but the study did not test headphones.
 
 ### 13. Do not keep increasing your weekly work hours: beyond about 49 hours, each extra hour adds less work
@@ -132,7 +132,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: Records from British munitions factories during World War I show that up to 49 hours a week, the amount of work rose in proportion to hours worked. Beyond 49 hours, each additional hour produced less. Output after 70 hours a week was almost the same as after 56 hours, so those extra 14 hours added almost nothing.
 - Benefit: Output records for British munitions factory workers during World War I show that up to 49 hours a week, output was proportional to hours worked. Beyond 49 hours, output began to grow more slowly. It peaked at about 63 hours. Output after 70 hours was almost the same as after 56 hours, so the extra 14 hours produced almost nothing.
 - Evidence grade: B
-- Source: Pencavel (2015). The Productivity of Working Hours. The Economic Journal. <https://doi.org/10.1111/ecoj.12166>
+- Sources: Pencavel (2015). The Productivity of Working Hours. The Economic Journal. <https://doi.org/10.1111/ecoj.12166>
 - Notes: The data came from factories a century ago, where the work was physical and most workers were women. The same threshold may not apply to intellectual work; the author also noted that it could be higher or lower in other occupations. The reliable finding is the direction: beyond a certain point, extra hours produce almost no additional work. The exact figure of 49 hours is not reliable.
 
 ### 14. When you catch yourself repeatedly thinking about the same upsetting event, switch to a hands-on task
@@ -141,7 +141,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: Repeatedly thinking about the same upsetting event can worsen depression, strengthen negative thoughts, make it harder to solve problems and take action, and wear out people around you who are willing to listen. When you notice yourself going in circles, do something hands-on.
 - Benefit: A review of multiple studies found that repeatedly dwelling on upsetting events (rumination) can worsen depression. It can also reinforce negative thinking and weaken problem-solving ability. It can get in the way of taking action and wear out people around you who are willing to listen. It is associated with anxiety, binge eating, heavy drinking, and self-harm.
 - Evidence grade: B
-- Source: Nolen-Hoeksema, Wisco & Lyubomirsky (2008). Rethinking Rumination. Perspectives on Psychological Science. <https://doi.org/10.1111/j.1745-6924.2008.00088.x>
+- Sources: Nolen-Hoeksema, Wisco & Lyubomirsky (2008). Rethinking Rumination. Perspectives on Psychological Science. <https://doi.org/10.1111/j.1745-6924.2008.00088.x>
 - Notes: The review gives directions, not numbers. “Switch to another task” is the author’s own approach. The evidence supports only this point: shifting your attention is better than continuing to go in circles. No one has compared which task to switch to.
 
 ### 15. Treat thoughts like “things will definitely get worse” as symptoms, not facts
@@ -150,7 +150,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: In a 20-year twin study, each one-step increase in pessimism was associated with about a 13% higher risk of death during follow-up and about a 20% higher risk of death from cardiovascular disease. A higher optimism score did not bring a corresponding benefit. So address pessimism, not a supposed lack of positivity.
 - Benefit: Among 2,978 Australian twins aged 50 and older followed for an average of 20 years, 1,068 died during follow-up. For each one-standard-deviation increase in pessimism, the risk of death during follow-up was about 13% higher (hazard ratio 1.134). The 95% confidence interval was 1.065–1.207, P=8.85×10⁻⁵. Cardiovascular mortality was about 20% higher (1.196, 1.045–1.368, P=0.0093). Pessimism was not associated with cancer mortality. Optimism scores were not clearly associated with mortality either.
 - Evidence grade: B
-- Source: Whitfield JB, Zhu G, Landers JG, Martin NG (2020). Pessimism is associated with greater all-cause and cardiovascular mortality, but optimism is not protective. Scientific Reports, 10, 12609. <https://doi.org/10.1038/s41598-020-69388-y>
+- Sources: Whitfield JB, Zhu G, Landers JG, Martin NG (2020). Pessimism is associated with greater all-cause and cardiovascular mortality, but optimism is not protective. Scientific Reports, 10, 12609. <https://doi.org/10.1038/s41598-020-69388-y>
 - Notes: Contested. This was an observational study, not a randomized trial. One possible explanation is that people become pessimistic because they are already ill. The authors argued that, if so, pessimism should also be associated with cancer mortality. However, unmeasured factors may still explain the finding. Optimism did not appear protective, so you do not need to force yourself to “think positively.” The point is not to treat pessimistic expectations as accurate predictions of the future.
 
 ### 16. Reduce relationships that drain you, and learn to refuse requests you don't want to accept
@@ -159,7 +159,7 @@ The items in this section are grouped by topic below. Item numbers are in parent
 - In plain language: In a survey of widowed women aged 60 to 89, upsetting interactions were more strongly and consistently linked to well-being than pleasant interactions were. So start by cutting back before adding more.
 - Benefit: A survey of 120 widowed women aged 60 to 89 found that upsetting interactions were more consistently and strongly associated with psychological well-being than pleasant interactions were. Based on this finding, one draining person may do more harm than one supportive person does good.
 - Evidence grade: C
-- Source: Rook (1984). The negative side of social interaction: Impact on psychological well-being. Journal of Personality and Social Psychology. <https://doi.org/10.1037/0022-3514.46.5.1097>
+- Sources: Rook (1984). The negative side of social interaction: Impact on psychological well-being. Journal of Personality and Social Psychology. <https://doi.org/10.1037/0022-3514.46.5.1097>
 - Notes: The participants were a specific group, and the one-time survey cannot establish what came first. It measured well-being, not energy. Including this item in this section is the author's inference. There is no objective standard for which relationships count as “draining”; you have to judge for yourself.
 
 ### 17. When angry, leave first; treat the other person like the weather, not an enemy

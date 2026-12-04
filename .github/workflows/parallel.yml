@@ -1,0 +1,35 @@
+# 跨语言同步检查：book/cn 是唯一事实源，en/vi 是翻译。
+# 检查每个文件的每个条目：编号一致、六个字段行齐全、成本标签原样保留、
+# 证据等级字母一致（翻译可以附注争议等限定语）、来源链接集合一致。
+# 正文 CI（book.yml）只盯 book/cn；这个 workflow 专门盯翻译改动。
+name: translations
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - book/en/**/*.md
+      - book/vi/**/*.md
+      - docs/en/**/*.md
+      - docs/vi/**/*.md
+      - tools/check-parallel.mjs
+      - .github/workflows/parallel.yml
+  pull_request:
+    paths:
+      - book/en/**/*.md
+      - book/vi/**/*.md
+      - docs/en/**/*.md
+      - docs/vi/**/*.md
+      - tools/check-parallel.mjs
+      - .github/workflows/parallel.yml
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/check-parallel.mjs
